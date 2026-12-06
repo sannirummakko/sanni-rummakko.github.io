@@ -1,0 +1,19 @@
+{
+  "data": [
+    {
+      "type": "lei-records",
+      "id": "5493001KJTIIGC8Y1R12",
+      "attributes": {
+        "lei": "5493001KJTIIGC8Y1R12",
+        "entity": {
+          "legalName": {"name": "Example Child Oy"},
+          "status": "ACTIVE",
+          "jurisdiction": "FI",
+          "legalForm": {"id": "ABCD"},
+          "legalAddress": {"city": "Tampere", "country": "FI"}
+        },
+        "registration": {"status": "ISSUED", "lastUpdateDate": "2026-05-01T08:00:00+00:00"}
+      }
+    }
+  ]
+}
