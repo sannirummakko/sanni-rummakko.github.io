@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fi" data-l="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Phishing-sähköpostin analysaattori – Sanni Rummakko</title><script>(function(){var R=document.documentElement,l,t;R.classList.add('js');try{l=localStorage.getItem('l');t=localStorage.getItem('t')}catch(e){}l=l||((navigator.language||'').slice(0,2)=='fi'?'fi':'en');R.dataset.l=l;R.lang=l;if(t)R.dataset.theme=t})()</script><style>
+:root{color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#eef0f3;--bg2:#e2e6ea;--panel:#fff;--text:#0d141c;--muted:#55616d;--line:#c5ced7;--acc:#f5c518;--acc-ink:#1a1400;--link:#0a4d8c;--ph-bg:#fde0ef;--ph-text:#6b0b3a;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0e14;--bg2:#121923;--panel:#111822;--text:#eaeef3;--muted:#94a2b1;--line:#243040;--link:#f5c518;--ph-bg:#4a1030;--ph-text:#ffc2e0}}
+:root[data-theme="dark"]{--bg:#0a0e14;--bg2:#121923;--panel:#111822;--text:#eaeef3;--muted:#94a2b1;--line:#243040;--link:#f5c518;--ph-bg:#4a1030;--ph-text:#ffc2e0}
+html[data-l=fi] e,html[data-l=en] f{display:none}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background:radial-gradient(900px 520px at 88% -6%,color-mix(in srgb,var(--acc) 18%,transparent),transparent 62%),var(--bg)}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;line-height:1.1}
+a{color:var(--link);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.ph{background:var(--ph-bg);color:var(--ph-text);padding:0 .3em;border-radius:3px}
+.note{padding:10px 22px;background:var(--ph-bg);color:var(--ph-text);font-size:14px;text-align:center}
+nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center;padding:20px 0;font-size:15px}
+nav b{margin-right:auto;font-family:var(--serif);font-size:19px}
+nav b::before{content:"";display:inline-block;width:10px;height:10px;background:var(--acc);transform:rotate(45deg);margin-right:10px}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--text)}
+.tg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.tg button,.ib{font:inherit;font-size:13px;font-weight:700;background:none;border:0;color:var(--muted);padding:6px 12px;cursor:pointer}
+.tg button[aria-pressed=true]{background:var(--acc);color:var(--acc-ink)}
+.ib{border:1px solid var(--line);border-radius:99px;font-size:16px;padding:4px 11px;color:var(--text)}
+.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:44px;align-items:center;padding:46px 0 70px}
+.hero h1{font-size:clamp(40px,7.6vw,90px);letter-spacing:-.03em;line-height:1.04}
+.hero .lead{font-size:clamp(18px,2.3vw,22px);color:var(--muted);margin:26px 0 0;max-width:30em}
+.rd{position:relative;display:inline-block}
+.rd::after{content:"";position:absolute;inset:.1em -.06em .02em;background:var(--text);transform-origin:100% 50%;animation:rd 1s .9s cubic-bezier(.7,0,.2,1) both}
+@keyframes rd{to{transform:scaleX(0)}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:12px 22px;border-radius:99px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--text);transition:transform .2s}
+.btn.pri{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}.btn:hover{transform:translateY(-2px)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;position:relative}
+.id{box-shadow:0 18px 50px -28px #000a}
+.id::before{content:"Esittely";position:absolute;top:-13px;left:22px;background:var(--acc);color:var(--acc-ink);font-size:13px;font-weight:700;padding:3px 14px;border-radius:8px 8px 0 0}
+html[data-l=en] .id::before{content:"Profile"}
+.card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15px}
+.card dt{color:var(--muted)}.card dd{margin:0;font-weight:600}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2ecc71;margin-right:8px;animation:p 2s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 #2ecc7199}70%,100%{box-shadow:0 0 0 10px #2ecc7100}}
+.band{overflow:hidden;border-block:1px solid var(--line);background:var(--bg2)}
+.track{display:flex;width:max-content;animation:mq 40s linear infinite}
+.half{display:flex}.half span{display:flex;align-items:center;padding:16px 44px 16px 0;font:italic 600 24px/1 var(--serif);white-space:nowrap}
+.half span::after{content:"";width:9px;height:9px;margin-left:44px;background:var(--acc);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:78px 0 6px}
+h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.02em;margin-bottom:10px}
+h2::after{content:"";display:block;width:56px;height:5px;background:var(--acc);margin-top:14px;border-radius:3px}
+.hint{color:var(--muted);font-size:15px;margin:18px 0 26px;max-width:40em}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;margin-top:30px}
+.skills h3{font-size:20px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;font-size:14px;font-weight:600;padding:3px 12px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.chip.ok{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}.chip.ph{border-color:transparent;color:var(--ph-text)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.proj{grid-column:span 3;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px;transition:transform .25s,border-color .25s}
+.proj:hover{transform:translateY(-4px);border-color:var(--acc)}.proj.full{grid-column:1/-1;padding:22px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.proj h3{font-size:23px;margin-bottom:10px}.proj p{margin:0 0 10px;font-size:16px}
+.proj .t{font-size:14.5px;color:var(--muted)}.proj .t b{color:var(--text)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:30px}
+.x{padding:0 0 18px;margin:0 0 18px;border-bottom:1px solid var(--line)}.x:last-child{border:0;margin:0;padding:0}
+.x small{display:block;color:var(--muted);font-size:14px}.x p{margin:4px 0 0;font-size:15.5px}
+.big{font-family:var(--serif);font-size:clamp(26px,4.4vw,46px);line-height:1.2;margin:28px 0 0}
+.big a{display:block;width:fit-content}
+footer{margin-top:90px;padding:26px 22px 60px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+@media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:30px}.proj{grid-column:1/-1}section{padding-top:56px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track,.dot{animation:none}.rd::after{display:none}.js .rv{opacity:1;transform:none;transition:none}.proj,.btn{transition:none}}
+.pg{max-width:780px}.pg h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.02em;margin:10px 0 18px}
+.pg .lead{font-size:20px;color:var(--muted);margin:0}.pg h2{font-size:28px;margin:44px 0 12px}
+.pg li{margin:0 0 8px}.pg ul{padding-left:1.2em}.back{display:inline-block;margin:6px 0 22px;font-size:15px}
+pre{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:12px 0}</style></head><body><div class="w pg"><nav aria-label="Menu"><b><a href="../index.html" style="color:inherit;text-decoration:none">Sanni Rummakko</a></b><a href="../index.html#projektit"><f>Projektit</f><e>Projects</e></a><span class="tg" role="group" aria-label="Kieli / Language"><button data-set="fi">FI</button><button data-set="en">EN</button></span><button class="ib" id="th" aria-label="Teema / Theme" title="Teema / Theme">◐</button></nav><a class="back" href="../index.html"><f>Takaisin portfolioon</f><e>Back to portfolio</e></a><div class="tags"><span class="chip ok"><f>Valmis</f><e>Complete</e></span><span class="chip"><f>Sähköpostiturvallisuus</f><e>Email security</e></span></div><h1><f>Phishing-sähköpostin analysaattori</f><e>Phishing email analyzer</e></h1><p class="lead"><f>Analysoi .eml-viestin ja antaa riskipisteet perusteluineen: otsikot, todennus, linkit ja liitteet.</f><e>Analyzes an .eml message and gives a risk score with reasons: headers, authentication, links and attachments.</e></p><div class="chips" style="margin-top:18px"><span class="chip"><f>Phishing-tunnistus</f><e>Phishing detection</e></span><span class="chip">SPF/DKIM/DMARC</span><span class="chip">HTTP/HTTPS</span><span class="chip">DNS</span></div><h2><f>Mitä se tekee</f><e>What it does</e></h2><ul><li><f>Otsikot: Reply-To eroaa lähettäjästä, brändi esiintyy näyttönimessä mutta ei verkkotunnuksessa, SPF/DKIM/DMARC epäonnistuu.</f><e>Headers: Reply-To differs from the sender, a brand appears in the display name but not the domain, SPF/DKIM/DMARC fails.</e></li><li><f>Linkit: IP-osoite, punycode, lyhentäjäpalvelu, salaamaton http ja linkin teksti, joka näyttää eri kohteen kuin mihin se vie.</f><e>Links: IP address, punycode, URL shortener, unencrypted http, and link text that shows a different destination than the real one.</e></li><li><f>Liitteet ja kieli: riskialttiit tiedostotyypit, kaksoispäätteet ja painostava kieli suomeksi ja englanniksi.</f><e>Attachments and language: risky file types, double extensions and pressuring language in Finnish and English.</e></li></ul><h2><f>Käyttö ja tulos</f><e>Usage and output</e></h2><pre>$ python3 phishcheck.py sample_phish.eml
+Riskitaso: KORKEA (pisteet 23)
+- [+2] Reply-To (mailbox.example) eroaa lähettäjän verkkotunnuksesta (paypa1-alerts.example)
+- [+3] Näyttönimessä mainitaan paypal, mutta lähettäjän verkkotunnus on paypa1-alerts.example
+- [+2] SPF-tarkistus epäonnistui (fail)
+- [+2] DKIM-tarkistus epäonnistui (fail)
+- [+3] DMARC-tarkistus epäonnistui (fail)
+- [+3] Linkki käyttää IP-osoitetta: 203.0.113.9
+- [+4] Linkin teksti näyttää paypal.com, mutta kohde on 203.0.113.9
+- [+1] Salaamaton http-linkki: 203.0.113.9
+- [+3] Painostavaa kieltä: urgent, immediately, verify your account
+
+$ python3 phishcheck.py sample_ok.eml
+Riskitaso: MATALA (pisteet 0)</pre><h2><f>Testit</f><e>Tests</e></h2><p><f>5 yksikkötestiä, kaikki läpi.</f><e>5 unit tests, all passing.</e></p><h2><f>Rajoitukset</f><e>Limitations</e></h2><ul><li><f>Heuristinen pisteytys, joka ei korvaa sähköpostipalvelimen suodatusta. Linkkien mainetta ei tarkisteta verkosta.</f><e>Heuristic scoring that does not replace mail gateway filtering. Link reputation is not checked online.</e></li><li><f>Avainsanalistat ovat pieniä esimerkkejä, ja esimerkkiviestit ovat keinotekoisia.</f><e>Keyword lists are small examples, and the sample messages are synthetic.</e></li></ul><p style="margin-top:40px"><span class="ph"><f>Tekijä ja kehitystapa: [kirjoita avoimesti, miten työ on tehty]</f><e>Author and development: [state openly how this was made]</e></span></p><p><a href="#"><span class="ph">[GitHub]</span></a></p></div><footer class="w">© 2026 Sanni Rummakko</footer><script>(function(){var R=document.documentElement;function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+var bs=document.querySelectorAll('[data-set]');function mark(){bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===R.dataset.l))})}
+bs.forEach(function(b){b.onclick=function(){R.dataset.l=R.lang=b.dataset.set;put('l',R.lang);mark()}});mark();
+document.getElementById('th').onclick=function(){var d=R.dataset.theme?R.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;R.dataset.theme=d?'light':'dark';put('t',R.dataset.theme)}})();</script></body></html>
