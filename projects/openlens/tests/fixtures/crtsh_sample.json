@@ -1,7 +1,0 @@
-[
-  {"id": 1, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "www.example.com", "name_value": "www.example.com\nexample.com", "not_before": "2026-11-20T00:00:00", "not_after": "2027-02-18T23:59:59"},
-  {"id": 2, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "dev-api.example.com", "name_value": "dev-api.example.com", "not_before": "2024-01-10T00:00:00", "not_after": "2024-04-09T23:59:59"},
-  {"id": 3, "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1", "common_name": "*.example.com", "name_value": "*.example.com\nexample.com", "not_before": "2025-06-01T00:00:00", "not_after": "2026-06-01T23:59:59"},
-  {"id": 4, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "vpn.example.com", "name_value": "vpn.example.com\nadmin.staging.example.com\nunrelated.org", "not_before": "2026-12-01T00:00:00", "not_after": "2027-03-01T23:59:59"},
-  {"id": 5, "issuer_name": "C=US, O=Let's Encrypt, CN=R3", "common_name": "user@example.com", "name_value": "user@example.com", "not_before": "2026-10-01T00:00:00", "not_after": "2027-01-01T23:59:59"}
-]
