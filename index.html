@@ -80,14 +80,7 @@ footer{margin-top:90px;padding:26px 22px 60px;border-top:1px solid var(--line);c
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track,.dot{animation:none}.rd::after{display:none}.js .rv{opacity:1;transform:none;transition:none}.proj,.btn{transition:none}}
 .two .card h3{font-size:21px}.two .card p{margin:8px 0 0;font-size:16px}
 .scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
-#dlog{background:var(--bg2);border-radius:10px;padding:12px;font-size:12.5px;max-height:220px;overflow:auto;white-space:pre-wrap;word-break:break-word}
-.cb{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:20;max-width:560px;margin:0 auto;padding:18px;box-shadow:0 10px 40px #0007}.cb[hidden]{display:none}
-.cb button,.again{font:inherit;font-weight:600;padding:8px 20px;margin:10px 8px 0 0;border-radius:99px;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);cursor:pointer}
-.m{font:inherit;font-weight:600;padding:8px 18px;margin:0 8px 8px 0;border-radius:99px;border:1px solid var(--line);background:none;color:var(--text);cursor:pointer}.m[aria-pressed=true]{background:var(--text);color:var(--bg)}
-.bar{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.5fr) 4.5em;gap:12px;align-items:center;margin-top:18px}.bar span{font-weight:600}.bar small{display:block;font-weight:400;color:var(--muted)}
-.bar i{display:block;height:28px;border-radius:4px;background:var(--line);transition:width .6s}.bar i.win{background:var(--acc)}.bar b{font-size:22px;text-align:right}
-.verdict{font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.25;margin:24px 0 0;min-height:2.5em}
-#case dl{grid-template-columns:auto 1fr}#case ol{padding-left:20px}#case li{margin-top:8px}details{margin-top:16px}summary{cursor:pointer;font-weight:600}.sql{overflow-x:auto;background:var(--bg2);padding:14px;border-radius:10px;font-size:13px}
+details{margin-top:16px}summary{cursor:pointer;font-weight:600}
 .term{background:#0a0e14;color:#e6edf3;border-radius:12px;padding:18px;margin-top:20px;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace}
 #out{max-height:240px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
 .term label{display:flex;flex-wrap:wrap;gap:8px;color:#f5c518}.term input{flex:1;min-width:12ch;background:none;border:0;color:#e6edf3;font:inherit;font-size:16px}
@@ -156,7 +149,7 @@ section{padding:58px 0 0}
 .trust .x p{font-size:15px}.trust .x small{margin-bottom:3px}
 .writing-links{margin-top:16px}.writing-links ul{margin:0;padding-left:22px}.writing-links li{margin:9px 0;font-size:15px}
 .demo-context{font-size:15px;max-width:70em;color:var(--muted)}
-#terminaali,#case,#demo{padding-top:38px}
+#terminaali{padding-top:38px}
 #tyokalut{border-top:1px solid var(--line);margin-top:58px;padding-top:34px}
 .contact{margin-top:62px;padding:30px;border-radius:16px;background:var(--panel);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center}
 .contact h2{font-size:clamp(30px,4vw,48px)}
@@ -167,7 +160,7 @@ section{padding:58px 0 0}
 footer{margin-top:42px}
 .js .rv,.js .rv.in{opacity:1;transform:none;transition:none}
 @media (max-width:820px){.hero,.featured-body,.contact{grid-template-columns:1fr;gap:22px}.hero{padding-top:26px;padding-bottom:30px}.hero h1{font-size:clamp(36px,7vw,56px)}section{padding-top:42px}.contact{padding:22px;margin-top:42px}.proj.featured,.proj{padding:20px}.hero-evidence{padding:20px}}
-@media (max-width:440px){.w{padding-inline:16px}nav{gap:10px 15px;font-size:13px}nav b{width:100%;margin-right:0}nav b a{font-size:18px}.hero h1{font-size:36px}.hero .cta{gap:9px}.btn{padding:10px 15px;font-size:15px}.card{padding:18px}.proj.featured,.proj{padding:17px}.project-actions{gap:8px 14px}.result-grid div{padding:9px 6px}.result-grid small{font-size:11px}body{overflow-wrap:anywhere}.term label{overflow-wrap:anywhere}.bar{gap:8px}.bar b{font-size:17px}}
+@media (max-width:440px){.w{padding-inline:16px}nav{gap:10px 15px;font-size:13px}nav b{width:100%;margin-right:0}nav b a{font-size:18px}.hero h1{font-size:36px}.hero .cta{gap:9px}.btn{padding:10px 15px;font-size:15px}.card{padding:18px}.proj.featured,.proj{padding:17px}.project-actions{gap:8px 14px}.result-grid div{padding:9px 6px}.result-grid small{font-size:11px}body{overflow-wrap:anywhere}.term label{overflow-wrap:anywhere}}
 
 .credential-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-top:24px}
 .credential-card{max-width:560px;min-width:0;padding:24px;display:grid;gap:10px;align-content:start}
@@ -177,12 +170,64 @@ footer{margin-top:42px}
 .credential-card p{margin:0;font-size:15px;line-height:1.5}
 .credential-card .credential-meta{color:var(--muted);font-size:14px}
 @media (max-width:440px){.credential-card{padding:18px}}
+#authwatch-demo{border-top:1px solid var(--line);margin-top:42px;padding-top:34px}
+#authwatch-demo .hint{max-width:65em}
+.aw-dashboard{padding:24px;min-width:0}
+.aw-toolbar,.aw-subhead,.aw-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.aw-toolbar h3{font-size:25px}.aw-toolbar p{margin:6px 0}
+.aw-muted{font-size:13px;color:var(--muted);line-height:1.45}
+.aw-toolbar-actions,.aw-footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.aw-button{font:600 13px/1.3 system-ui,sans-serif;border:1px solid var(--line);color:var(--text);background:var(--panel);border-radius:8px;padding:10px 12px;cursor:pointer}
+.aw-button:hover{border-color:var(--acc)}
+.aw-button[aria-pressed=true],.aw-button.aw-primary{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.aw-button:disabled{opacity:.55;cursor:not-allowed}
+.aw-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:20px 0}
+.aw-stats>div{border:1px solid var(--line);padding:13px;background:var(--bg);border-radius:10px;display:grid;gap:5px;align-content:space-between}
+.aw-stats span{font-size:13px;line-height:1.25;color:var(--muted)}
+.aw-stats strong{font:700 clamp(25px,3vw,34px)/1.15 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.aw-subhead h4{font-size:16px;margin:0;font-weight:650}
+.aw-chart-box{background:var(--bg);padding:16px;border:1px solid var(--line);border-radius:10px;margin-bottom:22px}
+.aw-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.aw-legend>span{display:flex;gap:5px;align-items:center}
+.aw-key{width:10px;height:10px;border-radius:2px;display:inline-block}
+.aw-key.failed,.aw-bar-failed{background:#d97706}
+.aw-key.accepted,.aw-bar-accepted{background:#0d9488}
+.aw-timeline{display:flex;align-items:stretch;gap:7px;min-height:110px;margin:15px 0 0;overflow-x:auto;padding:2px 0 6px}
+.aw-tick{flex:1;min-width:42px;display:grid;grid-template-rows:16px 74px 16px;justify-items:center;gap:4px;align-items:end}
+.aw-tick-count,.aw-tick-time{font:11px/1.2 ui-monospace,Menlo,monospace;color:var(--muted);white-space:nowrap}
+.aw-tick-stack{width:min(80%,42px);height:74px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end}
+.aw-tick-stack>div{flex:none;min-height:0}
+.aw-chart-box p{margin:4px 0 0}
+.aw-alert-list{display:grid;gap:8px;margin:12px 0 24px}
+.aw-alert{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;text-align:left;align-items:center;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;font:inherit;width:100%;min-width:0}
+.aw-alert:hover,.aw-alert[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 3px 0 var(--acc)}
+.aw-alert-title{display:block;font-weight:650;font-size:14px;line-height:1.35}
+.aw-alert-evidence{display:block;font-size:12px;color:var(--muted);margin-top:3px;overflow-wrap:anywhere}
+.aw-severity{font:700 11px/1.25 system-ui,sans-serif;text-transform:uppercase;border:1px solid;border-radius:5px;padding:4px 7px;white-space:nowrap}
+.aw-severity.critical{background:#7f1d1d;color:#fff;border-color:#ef4444}.aw-severity.high{background:#9a3412;color:#fff;border-color:#ea580c}.aw-severity.medium{background:#fef3c7;color:#854d0e;border-color:#d97706}
+.aw-event-panel{border-top:1px solid var(--line);padding-top:16px}
+.aw-scroll{max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.aw-table{font-size:13px;min-width:480px}
+.aw-table th{position:sticky;top:0;background:var(--bg);z-index:1}
+.aw-table th,.aw-table td{padding:9px 10px;white-space:nowrap;text-align:left}
+.aw-table td{font-variant-numeric:tabular-nums}
+.aw-table td:nth-child(2){font-family:ui-monospace,Menlo,monospace}
+.aw-log-result{font-weight:600}.aw-log-result::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;background:#0d9488}
+.aw-log-result.failed::before{background:#d97706}
+.aw-triage{border-left:3px solid var(--acc);background:var(--bg);padding:10px 12px;border-radius:4px;font-size:13px;line-height:1.5;margin:0 0 12px}
+.aw-triage strong{display:block;margin-bottom:4px}
+.aw-input-details{border:1px solid var(--line);border-radius:9px;margin:18px 0 0;padding:12px}
+.aw-raw{display:block;font:12px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical;margin:5px 0 12px}
+.aw-footer{border-top:1px solid var(--line);padding-top:14px;font-size:13px}
+.aw-dashboard [hidden]{display:none!important}
+@media (max-width:600px){.aw-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.aw-dashboard{padding:15px}.aw-chart-box{padding:12px}.aw-toolbar-actions{width:100%}.aw-toolbar-actions button{flex:1}.aw-alert{gap:7px;padding:11px}.aw-alert-evidence{font-size:11px}.aw-alert-title{font-size:13px}.aw-severity{font-size:10px;padding:4px}.aw-legend{gap:8px}}
+
 </style>
 </head>
 <body>
 <div class="w">
 <nav aria-label="Menu"><b><a href="#sopivuus">Sanni Rummakko</a></b>
-<a href="#projektit"><span class="lang-fi" lang="fi">Projektit</span><span class="lang-en" lang="en">Projects</span></a><a href="#osaaminen"><span class="lang-fi" lang="fi">Osaaminen</span><span class="lang-en" lang="en">Skills</span></a><a href="#kokemus"><span class="lang-fi" lang="fi">Kokemus</span><span class="lang-en" lang="en">Experience</span></a><a href="#sertifikaatit"><span class="lang-fi" lang="fi">Sertifikaatit</span><span class="lang-en" lang="en">Credentials</span></a><a href="#tyokalut"><span class="lang-fi" lang="fi">Demot</span><span class="lang-en" lang="en">Demos</span></a><a href="#yhteys"><span class="lang-fi" lang="fi">Yhteys</span><span class="lang-en" lang="en">Contact</span></a>
+<a href="#projektit"><span class="lang-fi" lang="fi">Projektit</span><span class="lang-en" lang="en">Projects</span></a><a href="#osaaminen"><span class="lang-fi" lang="fi">Osaaminen</span><span class="lang-en" lang="en">Skills</span></a><a href="#kokemus"><span class="lang-fi" lang="fi">Kokemus</span><span class="lang-en" lang="en">Experience</span></a><a href="#sertifikaatit"><span class="lang-fi" lang="fi">Sertifikaatit</span><span class="lang-en" lang="en">Credentials</span></a><a href="#authwatch-demo"><span class="lang-fi" lang="fi">Demot</span><span class="lang-en" lang="en">Demos</span></a><a href="#yhteys"><span class="lang-fi" lang="fi">Yhteys</span><span class="lang-en" lang="en">Contact</span></a>
 <span class="tg" role="group" aria-label="Kieli / Language"><button data-set="fi" aria-label="Suomi">FI</button><button data-set="en" aria-label="English">EN</button></span>
 <button class="ib" id="th" aria-label="Teema / Theme" title="Teema / Theme">◐</button></nav>
 <header id="sopivuus" class="hero">
@@ -211,7 +256,7 @@ footer{margin-top:42px}
 <div class="featured-body">
 <div><dl class="case-fields"><div><dt><span class="lang-fi" lang="fi">Tausta ja ongelma</span><span class="lang-en" lang="en">Problem</span></dt><dd><span class="lang-fi" lang="fi">Raaka SSH-loki ei yksin kerro, mitkä kirjautumiset vaativat tutkintaa. Tavoitteena oli muuntaa lokit haettaviksi tapahtumiksi ja perustelluiksi hälytyksiksi.</span><span class="lang-en" lang="en">Raw SSH logs alone do not identify which logins warrant investigation. The goal was to turn them into searchable events and explainable alerts.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Työkalut ja menetelmät</span><span class="lang-en" lang="en">Tools &amp; methods</span></dt><dd><span class="lang-fi" lang="fi">Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL, Docker Compose, pytest ja GitHub Actions; kolme sääntöpohjaista tunnistusta.</span><span class="lang-en" lang="en">Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL, Docker Compose, pytest and GitHub Actions; three rule-based detections.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Toteutus ja haaste</span><span class="lang-en" lang="en">Implementation &amp; challenge</span></dt><dd><span class="lang-fi" lang="fi">Jäsennin OpenSSH:n syslog- ja ISO-aikaleimoja, erotin tunnistuslogiikan tietokannasta ja toteutin lähdekohtaisen uudelleenlatauksen ilman tapahtumien tuplaantumista. Hälytyksiä voi suodattaa vakavuuden ja IP-osoitteen mukaan.</span><span class="lang-en" lang="en">Parsed OpenSSH syslog and ISO timestamps, separated detection logic from storage, and implemented source-specific re-ingestion without duplicate events. Alerts can be filtered by severity and source IP.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Tulos ja tekninen oppi</span><span class="lang-en" lang="en">Result &amp; technical takeaway</span></dt><dd><span class="lang-fi" lang="fi">Synteettisessä esimerkissä 113 tapahtumaa tuotti neljä hälytystä, joista kaksi oli korkean tai kriittisen vakavuuden hälytyksiä. Automaattinen testaus kattaa jäsentimen, tunnistussääntöjen, tietokannan ja API:n toiminnan. Aikavyöhykkeiden normalisointi ja luku-API:n tunnistautuminen ovat jatkokehityskohteita.</span><span class="lang-en" lang="en">In the synthetic example, 113 events generated four alerts, two high or critical. Automated tests cover the parser, detection rules, storage and API. Time-zone normalisation and authentication for read endpoints remain improvements.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Liiketoimintahyöty</span><span class="lang-en" lang="en">Business value</span></dt><dd><span class="lang-fi" lang="fi">Rakenteinen, perusteltu hälytys auttaa SOC-analyytikkoa priorisoimaan tutkintaa ilman jokaisen lokirivin manuaalista lukemista.</span><span class="lang-en" lang="en">Structured, explainable alerts help a SOC analyst prioritise investigations rather than reviewing every log line manually.</span></dd></div></dl>
 <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">SQLite / PostgreSQL</span><span class="chip">Docker Compose</span><span class="chip">pytest</span><span class="chip">GitHub Actions</span></div>
-<div class="project-actions"><a class="btn pri" href="https://github.com/sannirummakko/authwatch" data-project="authwatch"><span class="lang-fi" lang="fi">Lähdekoodi ja asennusohjeet</span><span class="lang-en" lang="en">Source code &amp; setup</span></a><a href="https://github.com/sannirummakko/authwatch/actions/workflows/ci.yml" data-project="authwatch-ci"><span class="lang-fi" lang="fi">CI-testitulokset</span><span class="lang-en" lang="en">CI test results</span></a></div>
+<div class="project-actions"><a class="btn pri" href="#authwatch-demo"><span class="lang-fi" lang="fi">Kokeile lokianalyysiä</span><span class="lang-en" lang="en">Try log analysis</span></a><a class="btn" href="https://github.com/sannirummakko/authwatch" data-project="authwatch"><span class="lang-fi" lang="fi">Lähdekoodi ja asennusohjeet</span><span class="lang-en" lang="en">Source code &amp; setup</span></a><a href="https://github.com/sannirummakko/authwatch/actions/workflows/ci.yml" data-project="authwatch-ci"><span class="lang-fi" lang="fi">CI-testitulokset</span><span class="lang-en" lang="en">CI test results</span></a></div>
 </div>
 <figure class="project-preview">
 <a href="assets/authwatch-dashboard.png" aria-label="AuthWatch – kuvakaappaus täysikokoisena / Full-size screenshot"><img src="assets/authwatch-dashboard.png" width="2564" height="1392" alt="AuthWatch dashboard, showing events, alert severities and failed logins" loading="eager" decoding="async"></a>
@@ -220,8 +265,48 @@ footer{margin-top:42px}
 <div class="proof-note"><b><span class="lang-fi" lang="fi">Automaattinen testaus</span><span class="lang-en" lang="en">Automated testing</span></b><p><span class="lang-fi" lang="fi">CI 29.12.2026: 51 perustestiä läpäisty ja 3 PostgreSQL-integraatiotestiä läpäisty erillisessä ajossa.</span><span class="lang-en" lang="en">CI 29 Dec 2026: 51 core tests passed, with 3 PostgreSQL integration tests passing in a separate run.</span></p><a href="https://github.com/sannirummakko/authwatch/actions/runs/52507042838"><span class="lang-fi" lang="fi">Katso testiajo</span><span class="lang-en" lang="en">View CI run</span></a></div>
 </figure>
 </div>
-</article><article id="mittausputki" class="proj case-card"><div class="tags"><span class="chip ok"><span class="lang-fi" lang="fi">Toimiva demo</span><span class="lang-en" lang="en">Working demo</span></span></div><h3><span class="lang-fi" lang="fi">Mittausputki — tietosuojan huomioiva sovellus</span><span class="lang-en" lang="en">Tracking pipeline — privacy-aware application</span></h3><p class="case-intro"><span class="lang-fi" lang="fi">Paikallinen full stack -demo, joka yhdistää käyttäjän suostumuksen, tiedonkeruun ja SQL-raportoinnin.</span><span class="lang-en" lang="en">A local full stack demo connecting consent, event collection and SQL reporting.</span></p><dl class="case-fields"><div><dt><span class="lang-fi" lang="fi">Tausta ja ongelma</span><span class="lang-en" lang="en">Problem</span></dt><dd><span class="lang-fi" lang="fi">Tapahtumamittauksessa sama tapahtuma voi kertautua ja keräys voi alkaa ennen suostumusta.</span><span class="lang-en" lang="en">Event tracking can produce duplicates and collect data before consent.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Työkalut ja menetelmät</span><span class="lang-en" lang="en">Tools &amp; methods</span></dt><dd><span class="lang-fi" lang="fi">Pythonin HTTP-palvelin, JavaScript, SQLite, SQL ja unittest.</span><span class="lang-en" lang="en">Python HTTP server, JavaScript, SQLite, SQL and unittest.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Toteutus ja haaste</span><span class="lang-en" lang="en">Implementation &amp; challenge</span></dt><dd><span class="lang-fi" lang="fi">Palvelin hyväksyy vain suostumuksella lähetetyt, validoidut tapahtumat. SQL:n UNIQUE-rajoite estää saman istunnon tapahtuman tuplaantumisen.</span><span class="lang-en" lang="en">The server accepts validated events only when consent is given. A SQL UNIQUE constraint prevents duplicate events within a session.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Tulos ja tekninen oppi</span><span class="lang-en" lang="en">Result &amp; technical takeaway</span></dt><dd><span class="lang-fi" lang="fi">Kanavakohtainen konversiosuppilo ilman evästeitä tai tallennettuja IP-osoitteita. Kolme unittest-testiä; validointia ja deduplikointia testataan. Paikallinen demo, ei tuotantotason mittausratkaisu.</span><span class="lang-en" lang="en">A channel-level conversion funnel without cookies or stored IP addresses. Three unittest tests cover consent, validation and deduplication. A local demo, not a production analytics system.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Liiketoimintahyöty</span><span class="lang-en" lang="en">Business value</span></dt><dd><span class="lang-fi" lang="fi">Luotettavampi tapahtumadata tukee päätöksentekoa ja vähentää tarpeetonta tiedonkeruuta.</span><span class="lang-en" lang="en">More reliable event data supports decisions and reduces unnecessary data collection.</span></dd></div></dl><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">JavaScript</span><span class="chip">unittest</span></div><div class="project-actions"><a class="btn pri" href="https://github.com/sannirummakko/sanni-rummakko.github.io/tree/main/mittausputki" id="repo" data-project="mittausputki"><span class="lang-fi" lang="fi">Lähdekoodi ja ohjeet</span><span class="lang-en" lang="en">Source code &amp; setup</span></a><a href="#case" data-project="analytics-demo"><span class="lang-fi" lang="fi">Analytiikkademo</span><span class="lang-en" lang="en">Analytics demo</span></a><small class="project-note"><span class="lang-fi" lang="fi">Toteutuksessa hyödynnetty tekoälyä.</span><span class="lang-en" lang="en">Built with AI assistance.</span></small></div></article><article id="kuntotarkistus" class="proj case-card"><div class="tags"><span class="chip ok"><span class="lang-fi" lang="fi">Toimiva skripti</span><span class="lang-en" lang="en">Working script</span></span></div><h3><span class="lang-fi" lang="fi">Linux Health Check — IT-tuen automaatio</span><span class="lang-en" lang="en">Linux Health Check — IT support automation</span></h3><p class="case-intro"><span class="lang-fi" lang="fi">Komentorivityökalu toistuvien järjestelmä- ja verkkotarkistusten nopeuttamiseen.</span><span class="lang-en" lang="en">A command-line tool to streamline recurring system and network checks.</span></p><dl class="case-fields"><div><dt><span class="lang-fi" lang="fi">Tausta ja ongelma</span><span class="lang-en" lang="en">Problem</span></dt><dd><span class="lang-fi" lang="fi">IT-tuen vianetsinnässä levy-, muisti- ja verkko-ongelmat on erotettava toisistaan nopeasti.</span><span class="lang-en" lang="en">IT support needs to distinguish disk, memory and network issues quickly.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Työkalut ja menetelmät</span><span class="lang-en" lang="en">Tools &amp; methods</span></dt><dd><span class="lang-fi" lang="fi">Bash, Linux, df, /proc/meminfo, ping, getent ja timeout.</span><span class="lang-en" lang="en">Bash, Linux, df, /proc/meminfo, ping, getent and timeout.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Toteutus ja haaste</span><span class="lang-en" lang="en">Implementation &amp; challenge</span></dt><dd><span class="lang-fi" lang="fi">Tarkistukset ovat vain lukevia ja palauttavat yhtenäiset OK- tai HUOM-viestit. Verkkoyhteys ja DNS tarkastetaan erikseen; estetty ping ei yksin tarkoita yhteysvikaa.</span><span class="lang-en" lang="en">Read-only checks return consistent OK or warning messages. Connectivity and DNS are checked separately; a blocked ping alone does not establish an outage.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Tulos ja tekninen oppi</span><span class="lang-en" lang="en">Result &amp; technical takeaway</span></dt><dd><span class="lang-fi" lang="fi">Skripti kokoaa neljän tarkistuksen tulokset ja huomioiden määrän yhteen yhteenvetoon. Rajaus: Linux; ei automaattista korjausta.</span><span class="lang-en" lang="en">The script summarises four checks and the number of warnings. Scope: Linux; no automatic remediation.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Liiketoimintahyöty</span><span class="lang-en" lang="en">Business value</span></dt><dd><span class="lang-fi" lang="fi">Vakioitu alkukartoitus auttaa vähentämään toistuvaa käsityötä ja suuntaamaan jatkotutkintaa.</span><span class="lang-en" lang="en">A consistent initial check reduces repetitive manual work and guides troubleshooting.</span></dd></div></dl><div class="chips"><span class="chip">Bash</span><span class="chip">Linux</span><span class="chip">TCP/IP</span><span class="chip">DNS</span></div><div class="project-actions"><a class="btn pri" href="https://github.com/sannirummakko/sanni-rummakko.github.io/blob/main/kuntotarkistus.sh" data-project="healthcheck"><span class="lang-fi" lang="fi">Katso lähdekoodi</span><span class="lang-en" lang="en">View source code</span></a><small class="project-note"><span class="lang-fi" lang="fi">Toteutuksessa hyödynnetty tekoälyä.</span><span class="lang-en" lang="en">Built with AI assistance.</span></small></div></article></div>
+</article><article id="mittausputki" class="proj case-card"><div class="tags"><span class="chip ok"><span class="lang-fi" lang="fi">Toimiva demo</span><span class="lang-en" lang="en">Working demo</span></span></div><h3><span class="lang-fi" lang="fi">Mittausputki — tietosuojan huomioiva sovellus</span><span class="lang-en" lang="en">Tracking pipeline — privacy-aware application</span></h3><p class="case-intro"><span class="lang-fi" lang="fi">Paikallinen full stack -demo, joka yhdistää käyttäjän suostumuksen, tiedonkeruun ja SQL-raportoinnin.</span><span class="lang-en" lang="en">A local full stack demo connecting consent, event collection and SQL reporting.</span></p><dl class="case-fields"><div><dt><span class="lang-fi" lang="fi">Tausta ja ongelma</span><span class="lang-en" lang="en">Problem</span></dt><dd><span class="lang-fi" lang="fi">Tapahtumamittauksessa sama tapahtuma voi kertautua ja keräys voi alkaa ennen suostumusta.</span><span class="lang-en" lang="en">Event tracking can produce duplicates and collect data before consent.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Työkalut ja menetelmät</span><span class="lang-en" lang="en">Tools &amp; methods</span></dt><dd><span class="lang-fi" lang="fi">Pythonin HTTP-palvelin, JavaScript, SQLite, SQL ja unittest.</span><span class="lang-en" lang="en">Python HTTP server, JavaScript, SQLite, SQL and unittest.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Toteutus ja haaste</span><span class="lang-en" lang="en">Implementation &amp; challenge</span></dt><dd><span class="lang-fi" lang="fi">Palvelin hyväksyy vain suostumuksella lähetetyt, validoidut tapahtumat. SQL:n UNIQUE-rajoite estää saman istunnon tapahtuman tuplaantumisen.</span><span class="lang-en" lang="en">The server accepts validated events only when consent is given. A SQL UNIQUE constraint prevents duplicate events within a session.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Tulos ja tekninen oppi</span><span class="lang-en" lang="en">Result &amp; technical takeaway</span></dt><dd><span class="lang-fi" lang="fi">Kanavakohtainen konversiosuppilo ilman evästeitä tai tallennettuja IP-osoitteita. Kolme unittest-testiä; validointia ja deduplikointia testataan. Paikallinen demo, ei tuotantotason mittausratkaisu.</span><span class="lang-en" lang="en">A channel-level conversion funnel without cookies or stored IP addresses. Three unittest tests cover consent, validation and deduplication. A local demo, not a production analytics system.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Liiketoimintahyöty</span><span class="lang-en" lang="en">Business value</span></dt><dd><span class="lang-fi" lang="fi">Luotettavampi tapahtumadata tukee päätöksentekoa ja vähentää tarpeetonta tiedonkeruuta.</span><span class="lang-en" lang="en">More reliable event data supports decisions and reduces unnecessary data collection.</span></dd></div></dl><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">JavaScript</span><span class="chip">unittest</span></div><div class="project-actions"><a class="btn pri" href="https://github.com/sannirummakko/sanni-rummakko.github.io/tree/main/mittausputki" id="repo" data-project="mittausputki"><span class="lang-fi" lang="fi">Lähdekoodi ja ohjeet</span><span class="lang-en" lang="en">Source code &amp; setup</span></a><small class="project-note"><span class="lang-fi" lang="fi">Toteutuksessa hyödynnetty tekoälyä.</span><span class="lang-en" lang="en">Built with AI assistance.</span></small></div></article><article id="kuntotarkistus" class="proj case-card"><div class="tags"><span class="chip ok"><span class="lang-fi" lang="fi">Toimiva skripti</span><span class="lang-en" lang="en">Working script</span></span></div><h3><span class="lang-fi" lang="fi">Linux Health Check — IT-tuen automaatio</span><span class="lang-en" lang="en">Linux Health Check — IT support automation</span></h3><p class="case-intro"><span class="lang-fi" lang="fi">Komentorivityökalu toistuvien järjestelmä- ja verkkotarkistusten nopeuttamiseen.</span><span class="lang-en" lang="en">A command-line tool to streamline recurring system and network checks.</span></p><dl class="case-fields"><div><dt><span class="lang-fi" lang="fi">Tausta ja ongelma</span><span class="lang-en" lang="en">Problem</span></dt><dd><span class="lang-fi" lang="fi">IT-tuen vianetsinnässä levy-, muisti- ja verkko-ongelmat on erotettava toisistaan nopeasti.</span><span class="lang-en" lang="en">IT support needs to distinguish disk, memory and network issues quickly.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Työkalut ja menetelmät</span><span class="lang-en" lang="en">Tools &amp; methods</span></dt><dd><span class="lang-fi" lang="fi">Bash, Linux, df, /proc/meminfo, ping, getent ja timeout.</span><span class="lang-en" lang="en">Bash, Linux, df, /proc/meminfo, ping, getent and timeout.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Toteutus ja haaste</span><span class="lang-en" lang="en">Implementation &amp; challenge</span></dt><dd><span class="lang-fi" lang="fi">Tarkistukset ovat vain lukevia ja palauttavat yhtenäiset OK- tai HUOM-viestit. Verkkoyhteys ja DNS tarkastetaan erikseen; estetty ping ei yksin tarkoita yhteysvikaa.</span><span class="lang-en" lang="en">Read-only checks return consistent OK or warning messages. Connectivity and DNS are checked separately; a blocked ping alone does not establish an outage.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Tulos ja tekninen oppi</span><span class="lang-en" lang="en">Result &amp; technical takeaway</span></dt><dd><span class="lang-fi" lang="fi">Skripti kokoaa neljän tarkistuksen tulokset ja huomioiden määrän yhteen yhteenvetoon. Rajaus: Linux; ei automaattista korjausta.</span><span class="lang-en" lang="en">The script summarises four checks and the number of warnings. Scope: Linux; no automatic remediation.</span></dd></div><div><dt><span class="lang-fi" lang="fi">Liiketoimintahyöty</span><span class="lang-en" lang="en">Business value</span></dt><dd><span class="lang-fi" lang="fi">Vakioitu alkukartoitus auttaa vähentämään toistuvaa käsityötä ja suuntaamaan jatkotutkintaa.</span><span class="lang-en" lang="en">A consistent initial check reduces repetitive manual work and guides troubleshooting.</span></dd></div></dl><div class="chips"><span class="chip">Bash</span><span class="chip">Linux</span><span class="chip">TCP/IP</span><span class="chip">DNS</span></div><div class="project-actions"><a class="btn pri" href="https://github.com/sannirummakko/sanni-rummakko.github.io/blob/main/kuntotarkistus.sh" data-project="healthcheck"><span class="lang-fi" lang="fi">Katso lähdekoodi</span><span class="lang-en" lang="en">View source code</span></a><small class="project-note"><span class="lang-fi" lang="fi">Toteutuksessa hyödynnetty tekoälyä.</span><span class="lang-en" lang="en">Built with AI assistance.</span></small></div></article></div>
 <div class="pending-block"><h3><span class="lang-fi" lang="fi">Muut toteutetut projektit</span><span class="lang-en" lang="en">Other implemented projects</span></h3><p class="hint"><span class="lang-fi" lang="fi">Näiden toteutukset ovat tällä hetkellä muualla, eikä lähdekoodi ole vielä julkisesti saatavilla. Alla ovat projektien aihe, käytetyt työkalut ja tavoiteltu hyöty. Toteutuksen haasteet, varmennetut tulokset ja lähdekoodilinkit täydennetään julkaisun yhteydessä.</span><span class="lang-en" lang="en">These implementations are currently stored elsewhere and their source code is not yet publicly available. The summaries cover the project topic, tools and expected value. Implementation challenges, verified results and source links will be added when published.</span></p><div class="pending-grid"><article class="card pending"><h4><span class="lang-fi" lang="fi">Turvallinen tapaustenhallinta</span><span class="lang-en" lang="en">Secure case management</span></h4><p><span class="lang-fi" lang="fi">Tietoturvatapausten käsittely: tunnistautuminen, käyttöoikeudet ja auditointiloki.</span><span class="lang-en" lang="en">Security case handling: authentication, access control and audit log.</span></p><div class="chips"><span class="chip">Flask</span><span class="chip">SQLite</span><span class="chip">REST</span><span class="chip">JavaScript</span><span class="chip">OWASP Top 10</span></div><p class="pending-value"><b><span class="lang-fi" lang="fi">Tavoiteltu hyöty:</span><span class="lang-en" lang="en">Expected value:</span></b> <span class="lang-fi" lang="fi">Jäljitettävä tapauskäsittely auttaa tietoturvatiimiä katselmoimaan päätöksiä ja käyttöoikeuksia.</span><span class="lang-en" lang="en">Traceable case handling helps security teams review decisions and access controls.</span></p></article><article class="card pending"><h4><span class="lang-fi" lang="fi">OSINT-tapaustyökalu</span><span class="lang-en" lang="en">OSINT case toolkit</span></h4><p><span class="lang-fi" lang="fi">Julkisten lähteiden analyysi, metatiedot, lähteiden yhdistäminen ja tutkintaraportointi.</span><span class="lang-en" lang="en">Public-source analysis, metadata, source correlation and investigation reporting.</span></p><div class="chips"><span class="chip">Python</span><span class="chip">OSINT</span><span class="chip">EXIF</span><span class="chip">Source evaluation</span></div><p class="pending-value"><b><span class="lang-fi" lang="fi">Tavoiteltu hyöty:</span><span class="lang-en" lang="en">Expected value:</span></b> <span class="lang-fi" lang="fi">Lähteiden jäljitettävyys tukee perusteltuja tutkintapäätöksiä.</span><span class="lang-en" lang="en">Source traceability supports evidence-based investigation decisions.</span></p></article><article class="card pending"><h4><span class="lang-fi" lang="fi">Phishing-sähköpostin analysaattori</span><span class="lang-en" lang="en">Phishing email analyser</span></h4><p><span class="lang-fi" lang="fi">Sähköpostin otsakkeiden, todennuksen, linkkien ja liitteiden tarkastelu riskin arviointiin.</span><span class="lang-en" lang="en">Review of email headers, authentication, links and attachments for risk assessment.</span></p><div class="chips"><span class="chip">.eml</span><span class="chip">SPF / DKIM / DMARC</span><span class="chip">DNS</span></div><p class="pending-value"><b><span class="lang-fi" lang="fi">Tavoiteltu hyöty:</span><span class="lang-en" lang="en">Expected value:</span></b> <span class="lang-fi" lang="fi">Yhdenmukainen arviointi auttaa priorisoimaan epäilyttäviä viestejä.</span><span class="lang-en" lang="en">Consistent assessment helps prioritise suspicious messages.</span></p></article><article class="card pending"><h4><span class="lang-fi" lang="fi">PCAP-analysaattori</span><span class="lang-en" lang="en">PCAP analyser</span></h4><p><span class="lang-fi" lang="fi">Verkkoliikenteen kaappaustiedostojen jäsennys ja epäilyttävien liikennemallien tarkastelu.</span><span class="lang-en" lang="en">Packet capture parsing and inspection of suspicious network patterns.</span></p><div class="chips"><span class="chip">Python</span><span class="chip">TCP/IP</span><span class="chip">DNS</span><span class="chip">Wireshark</span></div><p class="pending-value"><b><span class="lang-fi" lang="fi">Tavoiteltu hyöty:</span><span class="lang-en" lang="en">Expected value:</span></b> <span class="lang-fi" lang="fi">Verkkoliikenteen analyysi tukee poikkeamien rajaamista ja vianetsintää.</span><span class="lang-en" lang="en">Network traffic analysis supports incident scoping and troubleshooting.</span></p></article><article class="card pending"><h4><span class="lang-fi" lang="fi">Todistemanifesti</span><span class="lang-en" lang="en">Evidence integrity manifest</span></h4><p><span class="lang-fi" lang="fi">Tiedostoaineiston eheyden tarkistus SHA-256-tiivisteiden avulla.</span><span class="lang-en" lang="en">File evidence integrity checks using SHA-256 hashes.</span></p><div class="chips"><span class="chip">Python</span><span class="chip">SHA-256</span><span class="chip">Digital forensics</span></div><p class="pending-value"><b><span class="lang-fi" lang="fi">Tavoiteltu hyöty:</span><span class="lang-en" lang="en">Expected value:</span></b> <span class="lang-fi" lang="fi">Tarkistettava tiedostojen eheys auttaa säilyttämään tutkinta-aineiston luotettavuuden.</span><span class="lang-en" lang="en">Verifiable file integrity helps maintain trust in investigation evidence.</span></p></article></div></div>
+</section>
+
+<section id="authwatch-demo" aria-labelledby="aw-heading">
+  <h2 id="aw-heading">AuthWatch — <span class="lang-fi" lang="fi">lokianalyysi</span><span class="lang-en" lang="en">log analysis</span></h2>
+  <p class="hint"><span class="lang-fi" lang="fi">Tutki SSH-lokitapahtumia ja selvitä, miksi niistä muodostuu hälytyksiä. Selainversio käyttää AuthWatchin Python-projektin tunnistussääntöihin perustuvaa JavaScript-toteutusta. Esimerkkilokit ovat synteettisiä, eikä dataa lähetetä palvelimelle.</span><span class="lang-en" lang="en">Investigate SSH log events and see why they trigger alerts. This browser demo implements the Python project's detection rules in JavaScript. Sample logs are synthetic and no data is sent to a server.</span></p>
+  <div class="card aw-dashboard">
+    <div class="aw-toolbar">
+      <div><h3><span class="lang-fi" lang="fi">Tapahtumien tutkinta</span><span class="lang-en" lang="en">Event investigation</span></h3><p class="aw-muted"><span class="lang-fi" lang="fi">OpenSSH · ISO 8601 UTC · IPv4</span><span class="lang-en" lang="en">OpenSSH · ISO 8601 UTC · IPv4</span></p></div>
+      <div class="aw-toolbar-actions"><button type="button" class="aw-button" data-aw-example="incident"><span class="lang-fi" lang="fi">Epäilyttävä liikenne</span><span class="lang-en" lang="en">Suspicious activity</span></button><button type="button" class="aw-button" data-aw-example="normal"><span class="lang-fi" lang="fi">Normaali liikenne</span><span class="lang-en" lang="en">Normal activity</span></button></div>
+    </div>
+    <div class="aw-stats" aria-label="Tilastot / Statistics">
+      <div><span class="lang-fi" lang="fi">Tapahtumia</span><span class="lang-en" lang="en">Events</span><strong id="aw-total">—</strong></div>
+      <div><span class="lang-fi" lang="fi">Epäonnistuneita</span><span class="lang-en" lang="en">Failed logins</span><strong id="aw-failed">—</strong></div>
+      <div><span class="lang-fi" lang="fi">Hälytyksiä</span><span class="lang-en" lang="en">Alerts</span><strong id="aw-alerts">—</strong></div>
+      <div><span class="lang-fi" lang="fi">Korkea / kriittinen</span><span class="lang-en" lang="en">High / critical</span><strong id="aw-high">—</strong></div>
+    </div>
+    <div class="aw-chart-box">
+      <div class="aw-subhead"><h4><span class="lang-fi" lang="fi">Kirjautumiset ajan mukaan</span><span class="lang-en" lang="en">Logins over time</span></h4><div class="aw-legend"><span><i class="aw-key failed"></i><span class="lang-fi" lang="fi">Epäonnistunut</span><span class="lang-en" lang="en">Failed</span></span><span><i class="aw-key accepted"></i><span class="lang-fi" lang="fi">Onnistunut</span><span class="lang-en" lang="en">Accepted</span></span></div></div>
+      <div id="aw-timeline" class="aw-timeline" role="list"></div>
+      <p class="aw-muted" id="aw-chart-note"></p>
+    </div>
+    <div class="aw-subhead"><h4><span class="lang-fi" lang="fi">Hälytykset</span><span class="lang-en" lang="en">Alerts</span></h4><span class="aw-muted"><span class="lang-fi" lang="fi">Valitse hälytys tutkiaksesi tapahtumia.</span><span class="lang-en" lang="en">Select an alert to inspect its events.</span></span></div>
+    <div id="aw-alert-list" class="aw-alert-list"></div>
+    <div class="aw-event-panel">
+      <div class="aw-subhead"><h4><span class="lang-fi" lang="fi">Lokitapahtumat</span><span class="lang-en" lang="en">Log events</span></h4><button type="button" class="aw-button" id="aw-clear" hidden><span class="lang-fi" lang="fi">Näytä kaikki</span><span class="lang-en" lang="en">Show all</span></button></div>
+      <p id="aw-selection" class="aw-muted"></p>
+      <div id="aw-triage" class="aw-triage" hidden></div>
+      <div class="aw-scroll"><table class="aw-table"><thead><tr><th><span class="lang-fi" lang="fi">Aika (UTC)</span><span class="lang-en" lang="en">Time (UTC)</span></th><th><span class="lang-fi" lang="fi">Lähde-IP</span><span class="lang-en" lang="en">Source IP</span></th><th><span class="lang-fi" lang="fi">Käyttäjä</span><span class="lang-en" lang="en">User</span></th><th><span class="lang-fi" lang="fi">Tulos</span><span class="lang-en" lang="en">Result</span></th></tr></thead><tbody id="aw-events"></tbody></table></div>
+    </div>
+    <details class="aw-input-details"><summary><span class="lang-fi" lang="fi">Tutki tai muokkaa raakalokia</span><span class="lang-en" lang="en">Inspect or edit the raw log</span></summary>
+      <p class="aw-muted"><span class="lang-fi" lang="fi">Voit liittää omia anonymisoituja OpenSSH-tapahtumia ISO 8601 UTC -muodossa (IPv4). Enintään 1 000 riviä (200 000 merkkiä). Analyysi tapahtuu selaimessa.</span><span class="lang-en" lang="en">Paste anonymised OpenSSH events in ISO 8601 UTC format (IPv4). Up to 1,000 lines (200,000 characters). Analysis runs in the browser.</span></p>
+      <label class="aw-muted" for="aw-raw"><span class="lang-fi" lang="fi">SSH-loki</span><span class="lang-en" lang="en">SSH log</span></label>
+      <textarea class="inp aw-raw" id="aw-raw" rows="8" maxlength="200000" spellcheck="false" autocomplete="off"></textarea>
+      <button type="button" class="aw-button aw-primary" id="aw-run"><span class="lang-fi" lang="fi">Analysoi loki</span><span class="lang-en" lang="en">Analyse logs</span></button>
+    </details>
+    <p id="aw-status" role="status" class="aw-muted"></p>
+    <div class="aw-footer"><button type="button" class="aw-button" id="aw-export"><span class="lang-fi" lang="fi">Lataa analyysiraportti (JSON)</span><span class="lang-en" lang="en">Download analysis report (JSON)</span></button><a href="https://github.com/sannirummakko/authwatch/blob/main/app/detection/rules.py"><span class="lang-fi" lang="fi">Python-tunnistussäännöt</span><span class="lang-en" lang="en">Python detection rules</span></a></div>
+  </div>
+  <p class="demo-context"><span class="lang-fi" lang="fi">Hälytys on tutkintavihje, ei todiste tilimurrosta. Selainversio tunnistaa rajatun lokimuodon eikä käytä tietokantaa tai AuthWatchin FastAPI-rajapintaa. Selainversio on toteutettu tekoälyavusteisesti. Varsinainen sovellus, testit ja asennusohjeet löytyvät GitHubista.</span><span class="lang-en" lang="en">An alert is an investigation lead, not proof of compromise. This browser version supports a limited log format and does not use a database or AuthWatch's FastAPI backend. The browser version was built with AI assistance. The full application, tests and setup instructions are on GitHub.</span> <a href="https://github.com/sannirummakko/authwatch">GitHub</a></p>
+  <noscript><p>JavaScript required / JavaScript vaaditaan.</p></noscript>
 </section>
 
 <section id="osaaminen"><h2><span class="lang-fi" lang="fi">Tekninen osaamismatriisi</span><span class="lang-en" lang="en">Technical skills matrix</span></h2><p class="hint"><span class="lang-fi" lang="fi">Osaaminen on ryhmitelty työnäytteiden, opintojen ja käytännön kokemuksen perusteella — ei itsearvioituina prosentteina.</span><span class="lang-en" lang="en">Skills are grouped by work samples, coursework and practical experience, rather than self-assigned percentages.</span></p><div class="matrix"><article class="card matrix-card"><h3><span class="lang-fi" lang="fi">Ohjelmistokehitys ja testaus</span><span class="lang-en" lang="en">Software development &amp; testing</span></h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">REST API</span><span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">pytest</span><span class="chip">unittest</span><span class="chip">GitHub Actions</span><span class="chip">Git</span></div><p class="evidence-note"><span class="lang-fi" lang="fi">Työnäyte: AuthWatch ja mittausputki. Java kuuluu opintoihin.</span><span class="lang-en" lang="en">Work samples: AuthWatch and tracking pipeline. Java from coursework.</span></p></article><article class="card matrix-card"><h3><span class="lang-fi" lang="fi">Blue Team / puolustus</span><span class="lang-en" lang="en">Blue Team / defensive security</span></h3><div class="chips"><span class="chip">SIEM</span><span class="chip">Log analysis</span><span class="chip">Incident Response</span><span class="chip">Wazuh</span><span class="chip">Elastic SIEM</span><span class="chip">Security Onion</span><span class="chip">MISP</span><span class="chip">TheHive / Cortex</span></div><p class="evidence-note"><span class="lang-fi" lang="fi">Työnäyte: AuthWatch. SIEM-, uhkatieto- ja poikkeamanhallintatyökalut opintolaboratorioissa.</span><span class="lang-en" lang="en">Work sample: AuthWatch. SIEM, threat intelligence and incident management tools in coursework labs.</span></p></article><article class="card matrix-card"><h3><span class="lang-fi" lang="fi">Sovellusturva ja luvallinen testaus</span><span class="lang-en" lang="en">Application security &amp; authorised testing</span></h3><div class="chips"><span class="chip">OWASP Top 10</span><span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">Metasploit</span><span class="chip">Greenbone</span><span class="chip">Hardening</span><span class="chip">SHA-256</span></div><p class="evidence-note"><span class="lang-fi" lang="fi">Opintolaboratoriot: ethical hacking, haavoittuvuuksien tunnistus ja järjestelmien koventaminen.</span><span class="lang-en" lang="en">Coursework labs: ethical hacking, vulnerability assessment and system hardening.</span></p></article><article class="card matrix-card"><h3><span class="lang-fi" lang="fi">Verkot, järjestelmät ja IT-tuki</span><span class="lang-en" lang="en">Networks, systems &amp; IT support</span></h3><div class="chips"><span class="chip">Linux</span><span class="chip">Active Directory</span><span class="chip">Windows</span><span class="chip">TCP/IP</span><span class="chip">DNS</span><span class="chip">HTTP/HTTPS</span><span class="chip">Wireshark</span><span class="chip">VirtualBox</span><span class="chip">VMware</span><span class="chip">Docker</span><span class="chip">Bash</span><span class="chip">PowerShell</span><span class="chip">AWS (basics)</span></div><p class="evidence-note"><span class="lang-fi" lang="fi">Työnäyte: Linux Health Check. IT-tukikokemus ja JAMKin järjestelmä- ja verkkolaboratoriot.</span><span class="lang-en" lang="en">Work sample: Linux Health Check. IT support experience and JAMK systems and network labs.</span></p></article><article class="card matrix-card"><h3><span class="lang-fi" lang="fi">Data, tietokannat ja AI</span><span class="lang-en" lang="en">Data, databases &amp; AI</span></h3><div class="chips"><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">PostgreSQL</span><span class="chip">pandas</span><span class="chip">NumPy</span><span class="chip">Excel</span><span class="chip">AI-assisted coding</span><span class="chip">Prompt writing</span><span class="chip">AI output evaluation</span></div><p class="evidence-note"><span class="lang-fi" lang="fi">Työnäyte: mittausputki. Data-analyysi, tekoälyavusteinen työskentely ja tulosten kriittinen arviointi.</span><span class="lang-en" lang="en">Work sample: tracking pipeline. Data analysis, AI-assisted workflows and critical evaluation of outputs.</span></p></article><article class="card matrix-card"><h3><span class="lang-fi" lang="fi">Työskentely ja dokumentointi</span><span class="lang-en" lang="en">Workflows &amp; documentation</span></h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Jira Service Management</span><span class="chip">Microsoft Office</span><span class="chip">Teams</span><span class="chip">Technical writing</span></div><p class="evidence-note"><span class="lang-fi" lang="fi">Projektien README-ohjeet, testit, asiakaspalvelu ja käyttäjätuki.</span><span class="lang-en" lang="en">Project README documentation, tests, customer service and user support.</span></p></article></div></section>
@@ -270,17 +355,7 @@ footer{margin-top:42px}
 
 <section id="terminaali" class="rv"><h2><span class="lang-fi" lang="fi">Terminaali</span><span class="lang-en" lang="en">Terminal</span></h2><p class="hint"><span class="lang-fi" lang="fi">Kysy minusta komentoriviltä. Aloita komennolla</span><span class="lang-en" lang="en">Ask about me on the command line. Start with</span> <code>help</code>.</p><div class="term"><div id="out" aria-live="polite"></div><label>sanni@portfolio:~$ <input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Komento / Command"></label></div></section>
 
-<section id="case" class="rv"><h2><span class="lang-fi" lang="fi">Näytecase: kumpi kanava voittaa?</span><span class="lang-en" lang="en">Sample case: which channel wins?</span></h2><p class="hint"><span class="lang-fi" lang="fi">Keksitty saunavalmistaja ja keksityt kuukausiluvut. Vaihda mittaria ja katso, mitä päätökselle käy.</span><span class="lang-en" lang="en">A fictional sauna maker with invented monthly figures. Switch the metric and watch the decision change.</span></p><div class="card"><button class="m" data-m="lead"><span class="lang-fi" lang="fi">Hinta / tarjouspyyntö</span><span class="lang-en" lang="en">Cost per request</span></button><button class="m" data-m="deal"><span class="lang-fi" lang="fi">Hinta / kauppa</span><span class="lang-en" lang="en">Cost per deal</span></button><div class="bar"><span>Google Search<small>3 000 €, 60 <span class="lang-fi" lang="fi">pyyntöä</span><span class="lang-en" lang="en">requests</span>, 12 <span class="lang-fi" lang="fi">kauppaa</span><span class="lang-en" lang="en">deals</span></small></span><div><i id="bg"></i></div><b id="vg"></b></div><div class="bar"><span>Meta<small>2 000 €, 80 <span class="lang-fi" lang="fi">pyyntöä</span><span class="lang-en" lang="en">requests</span>, 4 <span class="lang-fi" lang="fi">kauppaa</span><span class="lang-en" lang="en">deals</span></small></span><div><i id="bm"></i></div><b id="vm"></b></div><p class="verdict" aria-live="polite"><span class="lang-fi" lang="fi" id="vf"></span><span class="lang-en" lang="en" id="ve"></span></p></div><div class="two"><div class="card"><h3><span class="lang-fi" lang="fi">Suositukseni</span><span class="lang-en" lang="en">My recommendations</span></h3><ol><li><span class="lang-fi" lang="fi">Kokeilisin siirtää 20 % Metan budjetista Google-hakuun neljäksi viikoksi. Keskiarvo ei kerro, mitä seuraava euro tuo, joten ensin testi.</span><span class="lang-en" lang="en">I would test moving 20% of the Meta budget to Google Search for four weeks. An average does not tell what the next euro brings, so test first.</span></li><li><span class="lang-fi" lang="fi">Veisin toteutuneet kaupat CRM:stä mainoskanaviin offline-konversioina, suostumusta kunnioittaen, jotta optimointi tähtää kauppoihin.</span><span class="lang-en" lang="en">I would send closed deals from the CRM to the ad platforms as offline conversions, respecting consent, so they optimise for sales.</span></li><li><span class="lang-fi" lang="fi">Ennen isoa päätöstä tarkistaisin otoksen (4 ja 12 kauppaa on vähän), kauppojen arvon, myyntisyklin ja attribuution.</span><span class="lang-en" lang="en">Before a big decision I would check sample size (4 and 12 deals is small), deal value, sales cycle and attribution.</span></li></ol></div><div class="card"><h3><span class="lang-fi" lang="fi">Mittaussuunnitelma</span><span class="lang-en" lang="en">Measurement plan</span></h3><dl><dt><span class="lang-fi" lang="fi">Tunnistus</span><span class="lang-en" lang="en">Identify</span></dt><dd><span class="lang-fi" lang="fi">lead_id lomakkeelta CRM:ään</span><span class="lang-en" lang="en">lead_id from form to CRM</span></dd><dt><span class="lang-fi" lang="fi">Näkyvyys</span><span class="lang-en" lang="en">Reach</span></dt><dd><span class="lang-fi" lang="fi">näytöt ja klikkaukset</span><span class="lang-en" lang="en">impressions and clicks</span></dd><dt><span class="lang-fi" lang="fi">Kiinnostus</span><span class="lang-en" lang="en">Interest</span></dt><dd><span class="lang-fi" lang="fi">hintalaskurin käyttö</span><span class="lang-en" lang="en">price calculator use</span></dd><dt><span class="lang-fi" lang="fi">Kauppa</span><span class="lang-en" lang="en">Sale</span></dt><dd><span class="lang-fi" lang="fi">tarjouspyyntö ja kauppa</span><span class="lang-en" lang="en">quote request and deal</span></dd><dt><span class="lang-fi" lang="fi">Pysyvyys</span><span class="lang-en" lang="en">Retention</span></dt><dd><span class="lang-fi" lang="fi">huoltotilaukset ja suositukset</span><span class="lang-en" lang="en">service orders and referrals</span></dd></dl></div></div><details><summary><span class="lang-fi" lang="fi">Näytä SQL</span><span class="lang-en" lang="en">Show the SQL</span></summary><pre class="sql">WITH l AS (
-  SELECT channel, COUNT(*) AS leads,
-         COUNT(*) FILTER (WHERE deal_closed) AS deals
-  FROM leads GROUP BY channel
-)
-SELECT c.channel,
-  ROUND(c.cost / NULLIF(l.leads, 0)) AS cost_per_lead,
-  ROUND(c.cost / NULLIF(l.deals, 0)) AS cost_per_deal
-FROM channel_costs c JOIN l USING (channel);</pre></details></section>
 
-<section id="demo" class="rv"><h2><span class="lang-fi" lang="fi">Mittausdemo</span><span class="lang-en" lang="en">Tracking demo</span></h2><p class="hint"><span class="lang-fi" lang="fi">Paikallinen mittausdemo: klikkaile sivua ja katso, mitä tapahtumia dataLayeriin kirjautuu. Oletuksena suostumus on evätty. GTM-tunnusta ei ole asetettu, joten tapahtumia ei lähetetä analytiikkapalveluun.</span><span class="lang-en" lang="en">A local tracking demo: click around and see which events enter the dataLayer. Consent is denied by default. No GTM ID is configured, so events are not sent to an analytics service.</span></p><div class="card scroll"><table><tr><th><span class="lang-fi" lang="fi">Tavoite</span><span class="lang-en" lang="en">Goal</span></th><th>KPI</th><th><span class="lang-fi" lang="fi">Tapahtuma</span><span class="lang-en" lang="en">Event</span></th></tr><tr><td><span class="lang-fi" lang="fi">Kiinnostus herää</span><span class="lang-en" lang="en">Interest</span></td><td><span class="lang-fi" lang="fi">Projektien avaukset</span><span class="lang-en" lang="en">Project opens</span></td><td><code>project_open</code></td></tr><tr><td><span class="lang-fi" lang="fi">Yhteydenotto</span><span class="lang-en" lang="en">Contact</span></td><td><span class="lang-fi" lang="fi">Sähköpostiklikit</span><span class="lang-en" lang="en">Email clicks</span></td><td><code>contact_click</code></td></tr><tr><td><span class="lang-fi" lang="fi">Oikea kieli</span><span class="lang-en" lang="en">Right language</span></td><td><span class="lang-fi" lang="fi">Kielivalintojen jakauma</span><span class="lang-en" lang="en">Language split</span></td><td><code>language_change</code></td></tr></table><pre id="dlog" aria-live="polite"></pre><button class="again" id="again"><span class="lang-fi" lang="fi">Muuta suostumusta</span><span class="lang-en" lang="en">Change consent</span></button></div></section>
 
 <section id="yhteys" class="contact"><div><h2><span class="lang-fi" lang="fi">Ota yhteyttä</span><span class="lang-en" lang="en">Get in touch</span></h2><p><span class="lang-fi" lang="fi">Haen parhaillaan harjoittelu- ja junioritason tehtäviä ohjelmistokehityksen ja kyberturvallisuuden parissa.</span><span class="lang-en" lang="en">I’m currently looking for internships and junior roles in software development and cybersecurity.</span></p></div><div class="contact-actions"><a class="btn pri" href="mailto:sanni.rummakko@gmail.com"><span class="lang-fi" lang="fi">Lähetä sähköpostia</span><span class="lang-en" lang="en">Send an email</span></a><a class="contact-email" href="mailto:sanni.rummakko@gmail.com">sanni.rummakko@gmail.com</a><a class="btn" href="https://github.com/sannirummakko" id="gh"><span class="lang-fi" lang="fi">GitHub-profiili</span><span class="lang-en" lang="en">GitHub profile</span></a></div></section>
 </main>
@@ -298,36 +373,7 @@ if(!('IntersectionObserver' in window)){all();return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 els.forEach(function(e){io.observe(e)});setTimeout(all,4000)})();
 </script>
-<div class="card cb" id="cb" role="dialog" aria-label="Suostumus / Consent" hidden><span class="lang-fi" lang="fi">Mittausdemo: sallitaanko simuloitu analytiikkasuostumus? Mainontaan liittyvät suostumukset pysyvät evättyinä.</span><span class="lang-en" lang="en">Tracking demo: allow simulated analytics consent? Advertising consents remain denied.</span><div><button data-c="granted"><span class="lang-fi" lang="fi">Salli</span><span class="lang-en" lang="en">Allow</span></button><button data-c="denied"><span class="lang-fi" lang="fi">Hylkää</span><span class="lang-en" lang="en">Reject</span></button></div></div>
-<script>
-(function(){
-var GTM_ID=''; /* oma GTM-säiliön tunnus, esim. GTM-XXXXXXX */
-var log=document.getElementById('dlog'),bar=document.getElementById('cb'),loaded=false,saved;
-window.dataLayer=window.dataLayer||[];
-function gtag(){dataLayer.push(arguments)}
-function show(t){log.textContent+=t+'\n';log.scrollTop=log.scrollHeight}
-function consent(type,v){var s={analytics_storage:v,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};gtag('consent',type,s);show('consent '+type+' '+JSON.stringify(s))}
-function track(name,p){var o=Object.assign({event:name},p);dataLayer.push(o);show(JSON.stringify(o))}
-function load(){if(!GTM_ID||loaded)return;loaded=true;dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+GTM_ID;document.head.appendChild(s)}
-function choose(v){consent('update',v);if(v==='granted')load();bar.hidden=true;try{localStorage.setItem('c',v)}catch(e){}}
-consent('default','denied');
-try{saved=localStorage.getItem('c')}catch(e){}
-if(saved)choose(saved);
-document.querySelectorAll('[data-c]').forEach(function(b){b.onclick=function(){choose(b.dataset.c)}});
-document.getElementById('again').onclick=function(){bar.hidden=false};
-document.addEventListener('click',function(e){var a=e.target.closest('a,[data-set],[data-m]');if(!a)return;var u=a.getAttribute('href')||'';
-if(a.dataset.m)track('case_metric',{metric:a.dataset.m});
-else if(a.dataset.set)track('language_change',{language:a.dataset.set});
-else if(a.dataset.project)track('project_open',{project:a.dataset.project});
-else if(u.indexOf('mailto:')===0)track('contact_click',{method:'email'})});
-})();
-</script>
-<script>
-(function(){var D={lead:[50,25],deal:[250,500]},V={lead:['Meta näyttää puolet edullisemmalta.','Meta looks half the price.'],deal:['Päätös kääntyy: Google-haussa kauppa maksaa puolet vähemmän.','The decision flips: a deal costs half as much on Google Search.']},bs=document.querySelectorAll('[data-m]');
-function $(i){return document.getElementById(i)}
-function set(m){var d=D[m];['g','m'].forEach(function(k,i){$('b'+k).style.width=d[i]/Math.max(d[0],d[1])*100+'%';$('b'+k).className=d[i]===Math.min(d[0],d[1])?'win':'';$('v'+k).textContent=d[i]+' €'});$('vf').textContent=V[m][0];$('ve').textContent=V[m][1];bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.m===m))})}
-bs.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.m)})});set('lead')})();
-</script>
+
 <script>
 (function(){var o=document.getElementById('out'),c=document.getElementById('cmd');
 var T={help:['Komennot: whoami, skills, projects, experience, contact, clear','Commands: whoami, skills, projects, experience, contact, clear'],
@@ -364,6 +410,160 @@ f.addEventListener('change',function(){var file=f.files[0];sum='';hr.textContent
 file.arrayBuffer().then(function(b){return crypto.subtle.digest('SHA-256',b)}).then(function(d){if(f.files[0]!==file)return;sum=Array.from(new Uint8Array(d),function(n){return n.toString(16).padStart(2,'0')}).join('');cmp()}).catch(function(){hr.textContent=L('Laskenta ei onnistunut','Could not compute the hash')})});
 x.addEventListener('input',cmp);
 })();
+</script>
+<script>
+(function(){
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const L = (fi,en) => document.documentElement.dataset.l === 'fi' ? fi : en;
+  const SOURCE = 'https://github.com/sannirummakko/authwatch/blob/main/app/detection/rules.py';
+  const RANK = {CRITICAL:3,HIGH:2,MEDIUM:1};
+  const RULE = {
+    brute:{id:'ssh_brute_force',label:['Toistuvat kirjautumisvirheet','Repeated login failures'],triage:['Tarkista, onko lähde-IP tunnettu tai sallittu, ja tutki kohdetilin muut kirjautumiset ennen torjuntatoimia.','Check whether the source is known or authorised, and review other logins to the targeted account before taking containment action.']},
+    spray:{id:'ssh_password_spray',label:['Useisiin tileihin kohdistuneet yritykset','Password spray pattern'],triage:['Tarkista kohdetilien kirjautumiset, mahdolliset onnistumiset ja käyttäjätilien suojaukset. Usean tilin epäonnistumiset eivät yksin todista hyökkäystä.','Review logins to the targeted accounts, any successes and account protections. Failures across multiple accounts are not proof of an attack.']},
+    success:{id:'ssh_success_after_failures',label:['Onnistunut kirjautuminen virheiden jälkeen','Success after failures'],triage:['Varmista kirjautuminen tilin omistajalta ja tutki istuntoon liittyvä toiminta. Jos luvaton käyttö vahvistuu, noudata poikkeamanhallintaprosessia.','Verify the login with the account owner and investigate related session activity. If unauthorised access is confirmed, follow the incident response process.']}
+  };
+  let example='incident', events=[],alerts=[],stats={skipped:0,totalLines:0},selected=null,dirty=false,invalid=false;
+  const fmt = t => new Date(t).toISOString();
+  const validIP = s => /^(?:\d{1,3}\.){3}\d{1,3}$/.test(s) && s.split('.').every(p=>Number(p)<=255 && String(Number(p))===p);
+  function exampleLog(kind){
+    const data=[], base=Date.UTC(2026,11,29,9,0);
+    function add(s,ip,user,ok){data.push({t:base+s*1000,ip,user,ok});}
+    add(15,'192.0.2.10','deploy',true);
+    add(68,'192.0.2.10','deploy',false);
+    add(83,'192.0.2.10','deploy',true);
+    add(480,'192.0.2.11','ops',true);
+    if(kind==='incident'){
+      for(let i=0;i<7;i++) add(105+i*12,'198.51.100.27','admin',false);
+      add(204,'198.51.100.27','admin',true);
+      ['demo','guest','support','backup','operator','service'].forEach((user,i)=>add(125+i*90,'203.0.113.42',user,false));
+    }
+    return data.sort((a,b)=>a.t-b.t).map((e,i)=>fmt(e.t).replace('.000Z','Z')+' lab-host sshd['+(1200+i)+']: '+(e.ok?'Accepted':'Failed')+' password for '+e.user+' from '+e.ip+' port '+(42000+i)+' ssh2').join('\n');
+  }
+  function parse(raw){
+    const lines=raw.split(/\r?\n/).filter(s=>s.trim());
+    if(raw.length>200000||lines.length>1000)return {error:true};
+    const parsed=[];
+    let skipped=0;
+    for(const line of lines){
+      if(line.length>2000){skipped++;continue;}
+      const m = /^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?Z)\s+\S+\s+sshd(?:\[\d+\])?:\s+(Accepted|Failed)\s+(?:password|publickey)\s+for\s+(?:invalid user\s+)?([^\s]+)\s+from\s+([0-9.]+)\s+port\s+(\d{1,5})\s+ssh2(?:\s.*)?$/.exec(line.trim());
+      if(!m||!validIP(m[4])||Number(m[5])<1||Number(m[5])>65535){skipped++;continue;}
+      const t=Date.parse(m[1]);
+      if(!Number.isFinite(t)||fmt(t).slice(0,19)!==m[1].slice(0,19)){skipped++;continue;}
+      parsed.push({id:parsed.length+1,t,ip:m[4],user:m[3],type:m[2]==='Accepted'?'accepted':'failed'});
+    }
+    parsed.sort((a,b)=>a.t-b.t||a.id-b.id);
+    return {parsed,skipped,totalLines:lines.length};
+  }
+  function detect(input){
+    const failures=new Map(),output=[];
+    for(const e of input.filter(e=>e.type==='failed')){if(!failures.has(e.ip))failures.set(e.ip,[]);failures.get(e.ip).push(e);}
+    function bursts(items,maxGap){
+      const out=[];
+      for(const e of items){const current=out[out.length-1];if(!current||e.t-current[current.length-1].t>maxGap*1000)out.push([e]);else current.push(e);}return out;
+    }
+    function alert(rule,ip,items,severity,sameUser){
+      output.push({rule,ip,items,severity,users:[...new Set(items.map(e=>e.user))].sort(),sameUser:sameUser||0});
+    }
+    for(const [ip,items] of failures){
+      for(const group of bursts(items,60))if(group.length>=5)alert('brute',ip,group,group.length>=20?'HIGH':'MEDIUM');
+      for(const group of bursts(items,300)){
+        const n=new Set(group.map(e=>e.user)).size;
+        if(n>=5)alert('spray',ip,group,n>=15?'HIGH':'MEDIUM');
+      }
+    }
+    for(const login of input.filter(e=>e.type==='accepted')){
+      const recent=(failures.get(login.ip)||[]).filter(e=>e.t>=login.t-600000&&e.t<=login.t);
+      if(recent.length>=3){const same=recent.filter(e=>e.user===login.user).length;alert('success',login.ip,[...recent,login],same>=3?'CRITICAL':'HIGH',same);}
+    }
+    return output.sort((a,b)=>RANK[b.severity]-RANK[a.severity]||a.items[0].t-b.items[0].t);
+  }
+  function node(tag,cls,value){const el=document.createElement(tag);if(cls)el.className=cls;if(value!==undefined)el.textContent=value;return el;}
+  function severityName(s){return {CRITICAL:L('Kriittinen','Critical'),HIGH:L('Korkea','High'),MEDIUM:L('Keskitaso','Medium')}[s];}
+  function evidence(a){
+    if(a.rule==='success')return L(a.items.length-1+' virhettä, joista '+a.sameUser+' samalla tilillä, ennen onnistumista',a.items.length-1+' failures ('+a.sameUser+' on the same account) before success');
+    if(a.rule==='spray')return L(a.users.length+' eri käyttäjätunnusta · '+a.items.length+' virhettä',a.users.length+' distinct accounts · '+a.items.length+' failures');
+    return L(a.items.length+' virhettä · '+Math.round((a.items.at(-1).t-a.items[0].t)/1000)+' s',a.items.length+' failures · '+Math.round((a.items.at(-1).t-a.items[0].t)/1000)+' s');
+  }
+  function describeTime(t){return fmt(t).slice(0,19).replace('T',' ');}
+  function renderChart(){
+    const el=$('aw-timeline');el.replaceChildren();$('aw-chart-note').textContent='';
+    if(!events.length){el.append(node('p','aw-muted',L('Ei tapahtumia.','No events.')));return;}
+    const start=Math.floor(events[0].t/60000)*60000;
+    const span=events.at(-1).t-start;
+    const choices=[1,2,5,10,15,30,60,120,360,720,1440,10080,43200];
+    const mins=choices.find(v=>Math.floor(span/(v*60000))+1<=12)||Math.max(1,Math.ceil(span/(11*60000)));
+    const width=mins*60000,count=Math.floor(span/width)+1,buckets=Array.from({length:count},()=>({failed:0,accepted:0}));
+    for(const event of events)buckets[Math.floor((event.t-start)/width)][event.type]++;
+    const max=Math.max(1,...buckets.map(b=>b.failed+b.accepted));
+    buckets.forEach((b,i)=>{
+      const t=start+i*width;
+      const item=node('div','aw-tick');item.setAttribute('role','listitem');
+      const detail=describeTime(t)+' UTC — '+L(b.failed+' epäonnistunutta, '+b.accepted+' onnistunutta',b.failed+' failed, '+b.accepted+' accepted');
+      item.setAttribute('aria-label',detail);item.title=detail;
+      const label=fmt(t).slice(11,16),stack=node('div','aw-tick-stack');
+      for(const k of ['accepted','failed']){const bar=node('div','aw-bar-'+k);bar.style.height=(b[k]/max*74)+'px';stack.append(bar);}
+      item.append(node('span','aw-tick-count',b.failed+b.accepted),stack,node('span','aw-tick-time',label));el.append(item);
+    });
+    $('aw-chart-note').textContent=L('UTC · aikaväli '+mins+' min · '+describeTime(start)+' – '+describeTime(events.at(-1).t), 'UTC · '+mins+' min buckets · '+describeTime(start)+' – '+describeTime(events.at(-1).t));
+  }
+  function renderAlerts(){
+    const el=$('aw-alert-list');el.replaceChildren();
+    if(!alerts.length){el.append(node('p','aw-muted',events.length?L('Ei hälytyksiä nykyisillä tunnistussäännöillä.','No alerts under the current detection rules.'):L('Ei analysoitavia tapahtumia.','No events to analyse.')));return;}
+    alerts.forEach((a,i)=>{
+      const button=node('button','aw-alert');button.type='button';button.setAttribute('aria-pressed',String(selected===i));
+      const info=node('span');info.append(node('span','aw-alert-title',L(...RULE[a.rule].label)),node('span','aw-alert-evidence',a.ip+' · '+evidence(a)));
+      button.append(info,node('span','aw-severity '+a.severity.toLowerCase(),severityName(a.severity)));
+      button.addEventListener('click',()=>{selected=selected===i?null:i;renderAlerts();renderEvents();const buttons=el.querySelectorAll('button');buttons[i]?.focus({preventScroll:true});});
+      el.append(button);
+    });
+  }
+  function renderEvents(){
+    const a=selected===null?null:alerts[selected];
+    const shown=a?a.items.slice().sort((x,y)=>x.t-y.t||x.id-y.id):events;
+    $('aw-clear').hidden=!a;
+    $('aw-selection').textContent=a?L('Valittu hälytys · '+shown.length+' tapahtumaa · '+a.ip,'Selected alert · '+shown.length+' events · '+a.ip):L('Kaikki tapahtumat: '+shown.length,'All events: '+shown.length);
+    const triage=$('aw-triage');triage.hidden=!a;triage.replaceChildren();
+    if(a)triage.append(node('strong','',L('Tutkinnan seuraava vaihe','Next investigation step')),node('span','',L(...RULE[a.rule].triage)));
+    const body=$('aw-events');body.replaceChildren();
+    for(const e of shown){
+      const tr=node('tr');
+      for(const v of [describeTime(e.t),e.ip,e.user])tr.append(node('td','',v));
+      const td=node('td');td.append(node('span','aw-log-result '+e.type,e.type==='failed'?L('Epäonnistunut','Failed'):L('Onnistunut','Accepted')));tr.append(td);body.append(tr);
+    }
+    if(!shown.length){const tr=node('tr'),td=node('td','aw-muted',L('Ei tapahtumia.','No events.'));td.colSpan=4;tr.append(td);body.append(tr);}
+  }
+  function renderStatus(){
+    $('aw-status').textContent=invalid?L('Ylittää 1 000 rivin tai 200 000 merkin rajan. Pienennä syötettä.','Input exceeds 1,000 lines or 200,000 characters. Reduce the input.'):dirty?L('Raakaloki muuttui. Analysoi uudelleen päivittääksesi tulokset.','Raw log changed. Run analysis again to update results.'):L('Analysoitu '+events.length+' / '+stats.totalLines+' riviä. Ohitettu '+stats.skipped+' tunnistamatonta riviä.','Parsed '+events.length+' / '+stats.totalLines+' lines. Skipped '+stats.skipped+' unrecognised lines.');
+    $('aw-export').disabled=dirty||invalid||!events.length;
+  }
+  function render(){
+    $('aw-total').textContent=events.length;$('aw-failed').textContent=events.filter(e=>e.type==='failed').length;
+    $('aw-alerts').textContent=alerts.length;$('aw-high').textContent=alerts.filter(a=>RANK[a.severity]>=2).length;
+    document.querySelectorAll('[data-aw-example]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.awExample===example)));
+    renderChart();renderAlerts();renderEvents();renderStatus();
+  }
+  function analyse(){
+    const result=parse($('aw-raw').value);selected=null;
+    if(result.error){invalid=true;dirty=true;events=[];alerts=[];stats={skipped:0,totalLines:0};render();return;}
+    invalid=false;dirty=false;events=result.parsed;stats=result;alerts=detect(events);render();
+  }
+  function load(kind){example=kind;$('aw-raw').value=exampleLog(kind);analyse();}
+  document.querySelectorAll('[data-aw-example]').forEach(b=>b.addEventListener('click',()=>load(b.dataset.awExample)));
+  $('aw-raw').addEventListener('input',()=>{example=null;dirty=true;invalid=false;document.querySelectorAll('[data-aw-example]').forEach(b=>b.setAttribute('aria-pressed','false'));renderStatus();});
+  $('aw-run').addEventListener('click',analyse);
+  $('aw-clear').addEventListener('click',()=>{selected=null;renderAlerts();renderEvents();$('aw-alert-list').querySelector('button')?.focus();});
+  $('aw-export').addEventListener('click',()=>{
+    if(dirty||invalid||!events.length)return;
+    const report={demo:'AuthWatch browser demonstration',source:SOURCE,synthetic:example!==null,format:'ISO 8601 UTC, IPv4',event_count:events.length,failed_count:events.filter(e=>e.type==='failed').length,skipped_lines:stats.skipped,alerts:alerts.map(a=>({rule:RULE[a.rule].id,severity:a.severity,source_ip:a.ip,first_seen:fmt(a.items[0].t),last_seen:fmt(a.items.at(-1).t),event_count:a.items.length,usernames:a.users,events:a.items.map(e=>({timestamp:fmt(e.t),source_ip:e.ip,username:e.user,type:e.type}))}))};
+    const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'})),link=node('a');
+    link.href=url;link.download='authwatch-demo-report.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+  new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['data-l']});
+  load('incident');
+})();
+
 </script>
 </body>
 </html>
