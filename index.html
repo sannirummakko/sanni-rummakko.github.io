@@ -237,6 +237,56 @@ footer{margin-top:42px}
 #labrat .proj .case-intro{font-size:16px;margin-bottom:12px}
 #labrat .proj .chips{margin-top:14px}
 #labrat .proj.full .lab-list{max-width:75em}
+
+/* LOOP interactive map */
+.loop-demo{margin:8px 0 28px;border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.loop-demo-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.loop-demo-heading h4{font-family:var(--serif);font-size:23px;margin:0;line-height:1.2}
+.loop-filters{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:10px;align-items:end;margin-bottom:14px}
+.loop-filters label{display:grid;gap:4px;font-size:13px;font-weight:650;color:var(--muted)}
+.loop-filters input,.loop-filters select,.loop-control{box-sizing:border-box;width:100%;min-width:0;height:43px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;padding:8px 10px}
+.loop-control{width:auto;cursor:pointer;font-weight:650}
+.loop-filters :focus-visible,.loop-result:focus-visible,.loop-marker:focus-visible,.loop-map-btn:focus-visible,#loop-map:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.loop-map-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:start}
+.loop-map-wrap{min-width:0}
+#loop-map{height:400px;border:1px solid var(--line);border-radius:10px;position:relative;overflow:hidden;background:repeating-linear-gradient(0deg,#e1e9e4,#e1e9e4 63px,#c9d6ce 64px,#e1e9e4 65px);color:#152b22;touch-action:none;cursor:grab;isolation:isolate}
+#loop-map.loop-dragging{cursor:grabbing}
+#loop-tiles,#loop-markers{position:absolute;inset:0;overflow:hidden}
+#loop-tiles{pointer-events:none}
+#loop-markers{pointer-events:none}
+.loop-tile{position:absolute;top:0;left:0;width:256px;height:256px;max-width:none;user-select:none;pointer-events:none;display:block}
+.loop-tile-error{visibility:hidden}
+.loop-marker{position:absolute;transform:translate(-50%,-50%);border:2px solid white;box-shadow:0 2px 6px #0005;border-radius:50%;width:21px;height:21px;padding:0;background:#087f5b;color:white;display:grid;place-items:center;pointer-events:auto;font:700 11px/1 system-ui,sans-serif;cursor:pointer;z-index:1}
+.loop-marker[aria-pressed=true]{background:#f5c518;color:#1a1400;border-color:#1a1400;box-shadow:0 0 0 3px #fff,0 3px 8px #0007;width:27px;height:27px;z-index:2}
+.loop-marker[hidden]{display:none}
+.loop-marker:hover{z-index:3;box-shadow:0 0 0 3px #e9f8ef,0 3px 8px #0007}
+.loop-map-buttons{position:absolute;top:10px;left:10px;display:grid;gap:5px;z-index:5}
+.loop-map-btn{width:37px;height:37px;background:#fff;color:#152b22;font:700 23px/1 system-ui,sans-serif;border:1px solid #aeb9af;box-shadow:0 1px 5px #0002;border-radius:7px;cursor:pointer;touch-action:manipulation}
+.loop-map-btn:disabled{opacity:.5;cursor:default}
+.loop-attribution{position:absolute;bottom:0;right:0;font:11px/1.3 system-ui,sans-serif;padding:3px 5px;background:#fffffff0;color:#25382b;z-index:6}
+.loop-attribution a{color:#174f76;text-decoration:underline}
+#loop-map-status{font-size:12px;color:var(--muted);margin:7px 0 0}
+.loop-map-side{min-width:0;min-height:400px;max-height:400px;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);box-sizing:border-box}
+.loop-result-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 10px;padding:11px 12px;border-bottom:1px solid var(--line);font-size:14px}
+#loop-match-count{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+#loop-point-detail{padding:10px 12px;border-bottom:1px solid var(--line);max-height:56%;overflow-y:auto;flex-shrink:0}
+#loop-point-detail h5{font-size:15px;line-height:1.3;margin:0 0 4px;overflow-wrap:anywhere}
+#loop-point-detail .loop-address,#loop-point-detail .loop-operator{font-size:12.5px;color:var(--muted);margin:2px 0}
+.loop-material-heading{display:block;font-size:12px;margin:7px 0 4px}
+.loop-material-tags{display:flex;flex-wrap:wrap;gap:4px}
+.loop-material-tags .chip{font-size:11px;padding:2px 7px}
+.loop-shared{margin-top:7px;display:grid;gap:3px;font-size:12px}
+.loop-inline{background:none;border:none;text-align:left;color:var(--link);font-size:12px;text-decoration:underline;cursor:pointer;padding:0;overflow-wrap:anywhere}
+#loop-results-list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.loop-result{display:flex;flex-direction:column;text-align:left;width:100%;min-width:0;padding:9px 12px;border:0;border-bottom:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-size:13px;line-height:1.35;cursor:pointer;overflow-wrap:anywhere}
+.loop-result:hover,.loop-result[aria-pressed=true]{background:var(--bg2)}
+.loop-result[aria-pressed=true]{box-shadow:inset 4px 0 var(--acc)}
+.loop-result-address{font-size:12px;color:var(--muted);margin-top:3px}
+#loop-map-demo .loop-empty{font-size:13px;color:var(--muted);margin:0;padding:5px}
+#loop-map-demo .loop-footnote{font-size:12px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+@media(max-width:740px){.loop-map-layout{grid-template-columns:1fr}#loop-map{height:340px}.loop-map-side{min-height:0;max-height:345px;height:345px}.loop-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.loop-control{grid-column:2;justify-self:end}}
+@media(max-width:440px){.loop-demo{padding:12px}.loop-filters{grid-template-columns:1fr}.loop-control{grid-column:1}.loop-demo-heading h4{font-size:20px}#loop-map{height:320px}}
+
 </style>
 </head>
 <body>
@@ -316,6 +366,36 @@ footer{margin-top:42px}
   <div class="tags"><span class="chip ok"><span class="lang-fi" lang="fi">Opintoprojekti · 2023</span><span class="lang-en" lang="en">Course project · 2023</span></span><span class="chip"><span class="lang-fi" lang="fi">Parityö</span><span class="lang-en" lang="en">Pair project</span></span></div>
   <h3>LOOP — <span class="lang-fi" lang="fi">kierrätyspistehaku</span><span class="lang-en" lang="en">recycling point finder</span></h3>
   <p class="case-intro"><span class="lang-fi" lang="fi">JAMKin Full Stack Programming -kurssilla toteutettu verkkosovellus, joka auttaa löytämään kierrätyspisteitä ja lajitteluohjeita Jyväskylässä.</span><span class="lang-en" lang="en">A web application built during JAMK’s Full Stack Programming course to help users find recycling points and sorting instructions in Jyväskylä.</span></p>
+<div id="loop-map-demo" class="loop-demo" aria-labelledby="loop-demo-heading">
+  <div class="loop-demo-heading"><h4 id="loop-demo-heading"><span class="lang-fi" lang="fi">Kokeile kierrätyspistekarttaa</span><span class="lang-en" lang="en">Try the recycling map</span></h4><span class="chip"><span class="lang-fi" lang="fi">Aineisto 2023</span><span class="lang-en" lang="en">2023 dataset</span></span></div>
+  <div class="loop-filters">
+    <label><span class="lang-fi" lang="fi">Hae kierrätyspistettä</span><span class="lang-en" lang="en">Find a recycling point</span><input type="search" id="loop-search" autocomplete="off" placeholder="Hae nimellä tai osoitteella"></label>
+    <label><span class="lang-fi" lang="fi">Materiaali</span><span class="lang-en" lang="en">Material</span><select id="loop-material"><option value="">Kaikki materiaalit</option></select></label>
+    <button class="loop-control" id="loop-clear" type="button"><span class="lang-fi" lang="fi">Tyhjennä</span><span class="lang-en" lang="en">Clear</span></button>
+  </div>
+  <div class="loop-map-layout">
+    <div class="loop-map-wrap">
+      <div id="loop-map" tabindex="0" role="region" aria-label="Interaktiivinen kartta / Interactive map">
+        <div id="loop-tiles" aria-hidden="true"></div>
+        <div id="loop-markers"></div>
+        <div class="loop-map-buttons">
+          <button type="button" class="loop-map-btn" id="loop-zoom-in" aria-label="Lähennä / Zoom in">+</button>
+          <button type="button" class="loop-map-btn" id="loop-zoom-out" aria-label="Loitonna / Zoom out">−</button>
+          <button type="button" class="loop-map-btn" id="loop-reset-view" aria-label="Sovita kartta / Fit map" title="Sovita kartta / Fit map">◎</button>
+        </div>
+        <div class="loop-attribution">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></div>
+      </div>
+      <p id="loop-map-status" role="status" hidden></p>
+    </div>
+    <aside class="loop-map-side" aria-label="Hakutulokset / Search results">
+      <div class="loop-result-header"><strong><span class="lang-fi" lang="fi">Kierrätyspisteet</span><span class="lang-en" lang="en">Recycling points</span></strong><span id="loop-match-count" aria-live="polite">58 / 58</span></div>
+      <div id="loop-point-detail" aria-live="polite"><p class="loop-empty"><span class="lang-fi" lang="fi">Valitse karttamerkki tai piste listalta.</span><span class="lang-en" lang="en">Select a marker or a point from the list.</span></p></div>
+      <div id="loop-results-list"></div>
+    </aside>
+  </div>
+  <p class="loop-footnote"><span class="lang-fi" lang="fi">Portfoliodemo on päivitetty alkuperäisestä vuoden 2023 aineistosta. Tiedot eivät välttämättä vastaa nykyisiä keräyspisteitä tai lajitteluohjeita.</span><span class="lang-en" lang="en">This portfolio demo uses the original 2023 dataset. Locations and accepted materials may have changed.</span> <a href="https://github.com/sannirummakko/sanni-rummakko.github.io/blob/main/assets/loop-map.js"><span class="lang-fi" lang="fi">Karttademon lähdekoodi</span><span class="lang-en" lang="en">Map demo source</span></a></p>
+  <noscript><p><span class="lang-fi" lang="fi">Karttademo tarvitsee JavaScriptin.</span><span class="lang-en" lang="en">The map demo requires JavaScript.</span></p></noscript>
+</div>
   <div class="featured-body">
     <div><dl class="case-fields"><div><dt><span class="lang-fi" lang="fi">Tausta ja ongelma</span><span class="lang-en" lang="en">Problem</span></dt><dd><span class="lang-fi" lang="fi">Kierrätyspisteiden ja eri tuotteiden lajitteluohjeiden etsiminen useasta lähteestä vie aikaa. Tavoitteena oli koota tieto yhteen näkymään.</span><span class="lang-en" lang="en">Finding collection points and sorting instructions across multiple sources takes time. We wanted to bring the information together in one interface.</span></dd></div>
 <div><dt><span class="lang-fi" lang="fi">Oma vastuu</span><span class="lang-en" lang="en">My contribution</span></dt><dd><span class="lang-fi" lang="fi">Vastasin kartan Google Maps -integraatiosta, JavaScript-hakutoiminnoista ja kierrätyspistetietojen käsittelystä. Keräsin pisteaineistoa Exceliin ja muunsin sen Pythonilla JSON-muotoon.</span><span class="lang-en" lang="en">I was responsible for the Google Maps integration, JavaScript search features and recycling-point data. I collected point data in Excel and converted it to JSON using Python.</span></dd></div>
@@ -325,8 +405,8 @@ footer{margin-top:42px}
     <div class="project-preview">
       <div class="result-grid loop-results"><div><strong>58</strong><small><span class="lang-fi" lang="fi">kierrätyspistetietuetta</span><span class="lang-en" lang="en">recycling-point records</span></small></div><div><strong>87</strong><small><span class="lang-fi" lang="fi">tuotekohtaista ohjetta</span><span class="lang-en" lang="en">product-specific instructions</span></small></div></div>
       <div class="proof-note"><b><span class="lang-fi" lang="fi">Toteutuksen rajaus</span><span class="lang-en" lang="en">Project scope</span></b>
-      <p><span class="lang-fi" lang="fi">Alkuperäinen selainpohjainen opintoprojekti. Lähdekoodi ja raportti ovat tallessa, mutta eivät julkisesti saatavilla. Nykyiseen aineistoon perustuvaa karttaa ei esitetä ajantasaisena palveluna.</span><span class="lang-en" lang="en">Original browser-based coursework project. The source code and report are retained but are not publicly available. The historical data is not presented as an up-to-date service.</span></p>
-      <p><span class="lang-fi" lang="fi">Jatkokehitys: mobiilikäyttö, API-avaimen käyttörajoitukset, tietojen validointi sekä automatisoidut testit.</span><span class="lang-en" lang="en">Next steps: mobile layout, API key restrictions, data validation and automated tests.</span></p></div>
+      <p><span class="lang-fi" lang="fi">Alkuperäinen selainpohjainen opintoprojekti. Lähdekoodi ja raportti ovat tallessa, mutta eivät julkisesti saatavilla. Karttademon uusi selainversio käyttää alkuperäistä aineistoa ja OpenStreetMap-taustakarttaa ilman Google Maps API -avainta.</span><span class="lang-en" lang="en">Original browser-based coursework project. The source code and report are retained but are not publicly available. The new browser-based map demo uses the original dataset and OpenStreetMap base tiles without a Google Maps API key.</span></p>
+      <p><span class="lang-fi" lang="fi">Jatkokehitys: aineiston ajantasaisuuden tarkistaminen ja alkuperäisen sovelluksen muiden toimintojen uudistaminen.</span><span class="lang-en" lang="en">Next steps: verifying the dataset is up to date and modernising other features of the original application.</span></p></div>
     </div>
   </div>
 </article>
@@ -686,5 +766,6 @@ x.addEventListener('input',cmp);
 })();
 
 </script>
+<script defer src="assets/loop-map.js"></script>
 </body>
 </html>
