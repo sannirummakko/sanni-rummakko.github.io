@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>{% block title %}SecureCase{% endblock %}</title>
+  <link rel="stylesheet" href="{{ 'app.css' if preview else url_for('static',filename='app.css') }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="{{ 'index.html' if preview else url_for('dashboard') }}"><span class="brand-mark" aria-hidden="true">SC</span> SecureCase</a>
+    {% if preview or g.user %}
+    <nav aria-label="Main navigation">
+      <a href="{{ 'index.html' if preview else url_for('dashboard') }}">Cases</a>
+      {% if not preview and g.user.role in ['admin','analyst'] %}<a href="{{ url_for('import_report') }}">Import</a>{% endif %}
+      {% if not preview and g.user.role == 'admin' %}<a href="{{ url_for('users') }}">Users</a>{% endif %}
+    </nav>
+    <div class="session">
+      {% if preview %}<span class="role">Read-only preview</span>
+      {% else %}<span class="role">{{ g.user.username }} · {{ g.user.role }}</span>
+      <form method="post" action="{{ url_for('logout') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="button subtle small">Sign out</button></form>{% endif %}
+    </div>
+    {% endif %}
+  </header>
+  <main id="main" class="shell">
+    {% if preview %}<div class="notice">Synthetic incident data · Read-only preview of the Flask application. <a href="https://github.com/sannirummakko/sanni-rummakko.github.io/tree/main/securecase">Source code &amp; local setup</a></div>{% endif %}
+    {% for category,message in get_flashed_messages(with_categories=true) %}<p role="status" class="notice {{ category }}">{{ message }}</p>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="shell footer">SecureCase · Local security incident management</footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Cases | SecureCase</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">SC</span> SecureCase</a>
+    
+    <nav aria-label="Main navigation">
+      <a href="index.html">Cases</a>
+      
+      
+    </nav>
+    <div class="session">
+      <span class="role">Read-only preview</span>
+      
+    </div>
+    
+  </header>
+  <main id="main" class="shell">
+    <div class="notice">Synthetic incident data · Read-only preview of the Flask application. <a href="https://github.com/sannirummakko/sanni-rummakko.github.io/tree/main/securecase">Source code &amp; local setup</a></div>
+    
+    
+<div class="page-head">
+  <div><p class="eyebrow">Incident management</p><h1>Investigation queue</h1><p class="muted">Prioritise, assign and track security cases.</p></div>
+  
+</div>
+<section class="metrics" aria-label="Case statistics">
+  <div class="metric"><span>Total cases</span><strong>6</strong></div>
+  <div class="metric"><span>Active investigations</span><strong>5</strong></div>
+  <div class="metric urgent"><span>High &amp; critical active</span><strong>3</strong></div>
+  <div class="metric"><span>Resolved &amp; closed</span><strong>1</strong></div>
+</section>
+<div class="queue-layout">
+  <section class="panel queue-panel">
+    <div class="panel-head"><div><h2>Cases</h2><p class="muted">6 matching cases</p></div></div>
+    
+    <div class="table-wrap">
+      <table><thead><tr><th>Case</th><th>Severity</th><th>Status</th><th>Assignee</th></tr></thead>
+      <tbody><tr>
+        <td><a class="case-link" href="case-5.html">SSH login after repeated failures · 198.51.100.27</a><small>SC-0005 · Authwatch</small></td>
+        <td><span class="pill critical">Critical</span></td>
+        <td><span class="status open">Open</span></td>
+        <td>Unassigned</td>
+      </tr><tr>
+        <td><a class="case-link" href="case-1.html">SSH login after multiple failures</a><small>SC-0001 · Sample</small></td>
+        <td><span class="pill critical">Critical</span></td>
+        <td><span class="status investigating">Investigating</span></td>
+        <td>demo-analyst</td>
+      </tr><tr>
+        <td><a class="case-link" href="case-2.html">Suspicious email attachment</a><small>SC-0002 · Sample</small></td>
+        <td><span class="pill high">High</span></td>
+        <td><span class="status open">Open</span></td>
+        <td>demo-analyst</td>
+      </tr><tr>
+        <td><a class="case-link" href="case-6.html">SSH password spray pattern · 203.0.113.42</a><small>SC-0006 · Authwatch</small></td>
+        <td><span class="pill medium">Medium</span></td>
+        <td><span class="status open">Open</span></td>
+        <td>Unassigned</td>
+      </tr><tr>
+        <td><a class="case-link" href="case-3.html">Unusual outbound DNS queries</a><small>SC-0003 · Sample</small></td>
+        <td><span class="pill medium">Medium</span></td>
+        <td><span class="status contained">Contained</span></td>
+        <td>demo-analyst</td>
+      </tr><tr>
+        <td><a class="case-link" href="case-4.html">Endpoint patch verification</a><small>SC-0004 · Sample</small></td>
+        <td><span class="pill low">Low</span></td>
+        <td><span class="status resolved">Resolved</span></td>
+        <td>demo-analyst</td>
+      </tr></tbody></table>
+    </div>
+    
+  </section>
+  <aside class="panel breakdown">
+    <h2>Active severity</h2>
+    <p class="muted">Open, investigating and contained</p>
+    <div class="severity-row"><span class="pill critical">Critical</span><strong>2</strong></div><div class="severity-row"><span class="pill high">High</span><strong>1</strong></div><div class="severity-row"><span class="pill medium">Medium</span><strong>2</strong></div><div class="severity-row"><span class="pill low">Low</span><strong>0</strong></div>
+    <hr><h2>Lifecycle</h2>
+    <div class="severity-row"><span class="status open">Open</span><strong>3</strong></div><div class="severity-row"><span class="status investigating">Investigating</span><strong>1</strong></div><div class="severity-row"><span class="status contained">Contained</span><strong>1</strong></div><div class="severity-row"><span class="status resolved">Resolved</span><strong>1</strong></div><div class="severity-row"><span class="status closed">Closed</span><strong>0</strong></div>
+  </aside>
+</div>
+
+  </main>
+  <footer class="shell footer">SecureCase · Local security incident management</footer>
+</body>
+</html>

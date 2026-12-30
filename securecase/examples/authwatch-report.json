@@ -1,0 +1,24 @@
+{
+  "demo": "AuthWatch synthetic example",
+  "synthetic": true,
+  "alerts": [
+    {
+      "rule": "ssh_success_after_failures",
+      "severity": "CRITICAL",
+      "source_ip": "198.51.100.27",
+      "first_seen": "2026-12-29T09:01:45Z",
+      "last_seen": "2026-12-29T09:03:24Z",
+      "event_count": 8,
+      "usernames": ["admin"]
+    },
+    {
+      "rule": "ssh_password_spray",
+      "severity": "MEDIUM",
+      "source_ip": "203.0.113.42",
+      "first_seen": "2026-12-29T09:02:05Z",
+      "last_seen": "2026-12-29T09:09:35Z",
+      "event_count": 6,
+      "usernames": ["demo", "guest", "support", "backup", "operator", "service"]
+    }
+  ]
+}

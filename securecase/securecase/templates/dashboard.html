@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Cases | SecureCase{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><p class="eyebrow">Incident management</p><h1>Investigation queue</h1><p class="muted">Prioritise, assign and track security cases.</p></div>
+  {% if not preview and g.user.role != 'viewer' %}<a class="button primary" href="{{ url_for('new_case') }}">+ New case</a>{% endif %}
+</div>
+<section class="metrics" aria-label="Case statistics">
+  <div class="metric"><span>Total cases</span><strong>{{ stats.total }}</strong></div>
+  <div class="metric"><span>Active investigations</span><strong>{{ stats.active }}</strong></div>
+  <div class="metric urgent"><span>High &amp; critical active</span><strong>{{ stats.urgent }}</strong></div>
+  <div class="metric"><span>Resolved &amp; closed</span><strong>{{ stats.counts.resolved + stats.counts.closed }}</strong></div>
+</section>
+<div class="queue-layout">
+  <section class="panel queue-panel">
+    <div class="panel-head"><div><h2>Cases</h2><p class="muted">{{ total }} matching case{{ '' if total == 1 else 's' }}</p></div></div>
+    {% if not preview %}
+    <form method="get" class="filters">
+      <label>Search<input name="query" placeholder="Title or description" maxlength="120" value="{{ filters.query }}"></label>
+      <label>Status<select name="status"><option value="">All statuses</option>{% for s in statuses %}<option value="{{ s }}" {% if filters.status == s %}selected{% endif %}>{{ s|title }}</option>{% endfor %}</select></label>
+      <label>Severity<select name="severity"><option value="">All severities</option>{% for s in severities %}<option value="{{ s }}" {% if filters.severity == s %}selected{% endif %}>{{ s|title }}</option>{% endfor %}</select></label>
+      <button class="button subtle" type="submit">Filter</button>
+    </form>
+    {% endif %}
+    <div class="table-wrap">
+      <table><thead><tr><th>Case</th><th>Severity</th><th>Status</th><th>Assignee</th></tr></thead>
+      <tbody>{% for c in cases %}<tr>
+        <td><a class="case-link" href="{{ 'case-' ~ c.id ~ '.html' if preview else url_for('case_detail',case_id=c.id) }}">{{ c.title }}</a><small>SC-{{ '%04d'|format(c.id) }} · {{ c.source|title }}</small></td>
+        <td><span class="pill {{ c.severity }}">{{ c.severity|title }}</span></td>
+        <td><span class="status {{ c.status }}">{{ c.status|title }}</span></td>
+        <td>{{ c.assignee or 'Unassigned' }}</td>
+      </tr>{% else %}<tr><td colspan="4" class="empty">No cases match your filters.</td></tr>{% endfor %}</tbody></table>
+    </div>
+    {% if not preview %}<div class="pagination">{% if page > 1 %}<a class="button subtle small" href="{{ url_for('dashboard',page=page-1,**filters) }}">Previous</a>{% endif %}<span>Page {{ page }}</span>{% if page*25 < total %}<a class="button subtle small" href="{{ url_for('dashboard',page=page+1,**filters) }}">Next</a>{% endif %}</div>{% endif %}
+  </section>
+  <aside class="panel breakdown">
+    <h2>Active severity</h2>
+    <p class="muted">Open, investigating and contained</p>
+    {% for s in severities|reverse %}<div class="severity-row"><span class="pill {{ s }}">{{ s|title }}</span><strong>{{ stats.severity[s] }}</strong></div>{% endfor %}
+    <hr><h2>Lifecycle</h2>
+    {% for s in statuses %}<div class="severity-row"><span class="status {{ s }}">{{ s|title }}</span><strong>{{ stats.counts[s] }}</strong></div>{% endfor %}
+  </aside>
+</div>
+{% endblock %}

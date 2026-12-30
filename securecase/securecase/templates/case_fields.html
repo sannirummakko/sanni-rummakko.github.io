@@ -1,0 +1,6 @@
+<label>Title<input name="title" maxlength="120" minlength="3" required value="{{ case.title if case else '' }}"></label>
+<div class="field-pair">
+  <label>Severity<select name="severity" required>{% for severity in severities %}<option value="{{ severity }}" {% if (case and case.severity == severity) or (not case and severity == 'medium') %}selected{% endif %}>{{ severity|title }}</option>{% endfor %}</select></label>
+  <label>Assignee<select name="assigned_to"><option value="">Unassigned</option>{% for u in assignees %}<option value="{{ u.id }}" {% if case and case.assigned_to == u.id %}selected{% endif %}>{{ u.username }}</option>{% endfor %}</select></label>
+</div>
+<label>Description<textarea name="description" rows="6" minlength="5" maxlength="6000" required>{{ case.description if case else '' }}</textarea></label>

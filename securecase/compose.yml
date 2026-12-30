@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8001:8001"
+    environment:
+      SECURECASE_SECRET_KEY: ${SECURECASE_SECRET_KEY:?Set SECURECASE_SECRET_KEY in .env}
+    volumes:
+      - securecase-data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+volumes:
+  securecase-data:

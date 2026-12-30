@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Users | SecureCase{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Users &amp; access</h1><p class="muted">Manage local accounts and review authentication activity.</p></div></div>
+<div class="detail-layout"><div class="detail-main">
+  <section class="panel"><h2>Accounts</h2><div class="table-wrap"><table><thead><tr><th>Username</th><th>Role</th><th>Created</th></tr></thead><tbody>{% for u in users %}<tr><td>{{ u.username }}</td><td>{{ u.role|title }}</td><td>{{ u.created_at[:10] }}</td></tr>{% endfor %}</tbody></table></div></section>
+  <section class="panel"><h2>Account activity</h2><ol class="timeline">{% for a in activity %}<li><div class="entry"><strong>{{ a.action|replace('_',' ')|title }}</strong><time>{{ a.created_at[:10] }} {{ a.created_at[11:19] }} UTC</time></div><p>{{ a.detail }}</p><small>{{ a.username }}</small></li>{% endfor %}</ol></section>
+</div><aside class="panel"><h2>Create account</h2><form method="post" class="stack">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label>Username<input name="username" required minlength="3" maxlength="40" autocomplete="off"></label>
+  <label>Role<select name="role"><option value="viewer">Viewer – read only</option><option value="analyst">Analyst – manage cases</option><option value="admin">Admin – manage users</option></select></label>
+  <label>Initial password<input name="password" type="password" minlength="12" maxlength="128" required autocomplete="new-password"></label>
+  <button class="button primary">Create user</button>
+</form></aside></div>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Import | SecureCase{% endblock %}
+{% block content %}
+<a class="back" href="{{ url_for('dashboard') }}">← All cases</a>
+<div class="page-head"><div><h1>Import AuthWatch alerts</h1><p class="muted">Turn a JSON report into investigation cases. Repeated alerts are skipped.</p></div></div>
+<form method="post" enctype="multipart/form-data" class="panel form-panel">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label>JSON report<input name="report" type="file" accept=".json,application/json" required></label>
+  <p class="muted">Maximum 256 KiB and 100 alerts. Use the AuthWatch browser export or an alerts/items JSON array with explicit timezone offsets. Upload anonymised test data only.</p>
+  <button class="button primary" type="submit">Import alerts</button>
+</form>
+{% endblock %}

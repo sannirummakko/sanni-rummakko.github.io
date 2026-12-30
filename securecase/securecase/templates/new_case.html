@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}New case | SecureCase{% endblock %}
+{% block content %}
+<a class="back" href="{{ url_for('dashboard') }}">← All cases</a>
+<div class="page-head"><div><h1>New investigation</h1><p class="muted">Record the observation and evidence, not an unverified conclusion.</p></div></div>
+<form method="post" class="panel form-panel">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  {% include "case_fields.html" %}
+  <button class="button primary" type="submit">Create case</button>
+</form>
+{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}{{ code }} | SecureCase{% endblock %}
+{% block content %}
+<div class="panel form-panel"><p class="eyebrow">Request not completed · {{ code }}</p><h1>{{ message }}</h1><p><a class="button subtle" href="{{ url_for('dashboard') if g.user else url_for('login') }}">Return to {{ 'cases' if g.user else 'sign in' }}</a></p></div>
+{% endblock %}

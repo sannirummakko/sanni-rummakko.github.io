@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}SC-{{ '%04d'|format(case.id) }} | SecureCase{% endblock %}
+{% block content %}
+<a class="back" href="{{ 'index.html' if preview else url_for('dashboard') }}">← Investigation queue</a>
+<div class="page-head case-head">
+  <div><p class="eyebrow">SC-{{ '%04d'|format(case.id) }} · {{ case.source|title }}</p><h1>{{ case.title }}</h1><div class="case-badges"><span class="pill {{ case.severity }}">{{ case.severity|title }}</span><span class="status {{ case.status }}">{{ case.status|title }}</span></div></div>
+</div>
+<div class="detail-layout">
+  <div class="detail-main">
+    <section class="panel"><div class="panel-head"><h2>Case overview</h2></div><p class="evidence">{{ case.description }}</p></section>
+    {% if not preview and g.user.role != 'viewer' %}
+    <section class="panel">
+      <h2>Update details</h2>
+      <form class="stack" action="{{ url_for('edit',case_id=case.id) }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="version" value="{{ case.version }}">
+        {% include "case_fields.html" %}
+        <button class="button subtle" type="submit">Save changes</button>
+      </form>
+    </section>
+    {% endif %}
+    <section class="panel">
+      <div class="panel-head"><div><h2>Investigation history</h2><p class="muted">Chronological audit entries, newest first</p></div></div>
+      {% if not preview and g.user.role != 'viewer' %}
+      <form class="note-form" method="post" action="{{ url_for('notes',case_id=case.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label>Add investigation note<textarea name="note" rows="3" minlength="5" maxlength="2000" required></textarea></label>
+        <button class="button subtle" type="submit">Add note</button>
+      </form>
+      {% endif %}
+      <ol class="timeline">{% for a in history %}<li><div class="entry"><strong>{{ a.action|replace('_',' ')|title }}</strong><time>{{ a.created_at[:10] }} {{ a.created_at[11:19] }} UTC</time></div><p>{{ a.detail }}</p><small>{{ a.username }}</small></li>{% endfor %}</ol>
+    </section>
+  </div>
+  <aside>
+    <section class="panel metadata"><h2>Case details</h2>
+      <dl><dt>Assignee</dt><dd>{{ case.assignee or 'Unassigned' }}</dd><dt>Created by</dt><dd>{{ case.creator }}</dd><dt>Source</dt><dd>{{ case.source|title }}</dd><dt>Created</dt><dd>{{ case.created_at[:10] }} {{ case.created_at[11:19] }} UTC</dd><dt>Updated</dt><dd>{{ case.updated_at[:10] }} {{ case.updated_at[11:19] }} UTC</dd><dt>Revision</dt><dd>{{ case.version }}</dd></dl>
+    </section>
+    {% if not preview and g.user.role != 'viewer' %}
+    <section class="panel">
+      <h2>Change status</h2>
+      <form class="stack" action="{{ url_for('status',case_id=case.id) }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="version" value="{{ case.version }}">
+        <label>Next status<select name="status" required>{% for state in transitions[case.status] %}<option value="{{ state }}">{{ state|title }}</option>{% endfor %}</select></label>
+        <label>Investigation rationale<textarea name="note" rows="4" minlength="5" maxlength="2000" required placeholder="What evidence supports this change?"></textarea></label>
+        <button class="button primary" type="submit">Update status</button>
+      </form>
+    </section>
+    {% endif %}
+  </aside>
+</div>
+{% endblock %}
